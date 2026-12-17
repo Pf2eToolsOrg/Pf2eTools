@@ -1,0 +1,4732 @@
+{
+	"spell": [
+		{
+			"name": "Accelerated Decomposition",
+			"source": "LODM",
+			"remaster": true,
+			"page": 287,
+			"focus": true,
+			"level": 6,
+			"traits": [
+				"uncommon",
+				"concentrate",
+				"focus",
+				"manipulate",
+				"oracle",
+				"void"
+			],
+			"subclass": {
+				"Mystery|Oracle|APG": [
+					"Blight|LODM"
+				]
+			},
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"F"
+				]
+			},
+			"entries": [
+				"You speed the natural process of a creature's decline and debilitation. As its body withers, the target takes {@damage 9d6} {@trait void|PC1} damage and must attempt a Fortitude save.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The target is unaffected."
+						],
+						"Success": [
+							"The target takes half damage and is your choice of {@condition clumsy|PC1} 1, {@condition drained|PC1} 1, or {@condition enfeebled|PC1} 1 for 1 round."
+						],
+						"Failure": [
+							"The target takes full damage and is clumsy 1, drained 1, and enfeebled 1 for 1 round."
+						],
+						"Critical Failure": [
+							"The creature takes double damage and is clumsy 1, drained 1, and enfeebled 1 for 1 minute."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The void damage increases by {@damage 1d6}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Acid Storm",
+			"source": "LODM",
+			"remaster": true,
+			"page": 256,
+			"level": 5,
+			"traits": [
+				"acid",
+				"concentrate",
+				"manipulate"
+			],
+			"traditions": [
+				"arcane",
+				"primal"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 120
+			},
+			"area": {
+				"types": [
+					"Burst"
+				],
+				"entry": "20-foot burst"
+			},
+			"savingThrow": {
+				"type": [
+					"R"
+				],
+				"basic": true
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You evoke a storm of acid rain that pelts the area for the spell's duration. A creature that begins its turn in the area takes {@damage 3d8} {@trait acid} damage (basic Reflex save)."
+			],
+			"heightened": {
+				"plusX": {
+					"2": [
+						"The damage increases by {@damage 1d8}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Acidic Burst",
+			"source": "LODM",
+			"remaster": true,
+			"page": 256,
+			"level": 1,
+			"traits": [
+				"acid",
+				"concentrate",
+				"manipulate"
+			],
+			"traditions": [
+				"arcane",
+				"primal"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"area": {
+				"types": [
+					"Emanation"
+				],
+				"entry": "5-foot emanation"
+			},
+			"savingThrow": {
+				"type": [
+					"R"
+				],
+				"basic": true
+			},
+			"entries": [
+				"You create a shell of {@trait acid} around yourself that immediately bursts outward, dealing {@damage 2d6} acid damage to each creature in the area with a basic Reflex save."
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The damage increases by {@damage 2d6}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Adapt Self",
+			"source": "LODM",
+			"remaster": true,
+			"page": 262,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate",
+				"morph"
+			],
+			"domains": [
+				"change|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You make subtle changes to your body to adapt to the situation. Choose one of the following options that applies to you.",
+				{
+					"type": "list",
+					"items": [
+						"If you are in water, you gain a swim Speed equal to half your Speed.",
+						"If you are in water, you become able to breathe water.",
+						"If it's too dark for you to see, you gain darkvision.",
+						"If you are in an environment of severe heat or severe cold, you are protected from the effects of severe heat or severe cold, and the spell lasts 10 minutes."
+					]
+				}
+			]
+		},
+		{
+			"name": "Adaptive Ablation",
+			"source": "LODM",
+			"remaster": true,
+			"page": 262,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus"
+			],
+			"domains": [
+				"change|LOGM"
+			],
+			"cast": {
+				"number": 1,
+				"unit": "reaction"
+			},
+			"trigger": "You take acid, cold, electricity, fire, or sonic damage.",
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You shift yourself to adapt to the mystical wavelengths of the energy damage, protecting yourself from further harm. You gain resistance 5 to the triggering energy type; you gain this resistance after you take the triggering damage, so it applies only to future damage you take during the duration."
+			],
+			"heightened": {
+				"plusX": {
+					"2": [
+						"The resistance increases by 5."
+					]
+				}
+			}
+		},
+		{
+			"name": "Agitate",
+			"source": "LODM",
+			"remaster": true,
+			"page": 256,
+			"level": 1,
+			"traits": [
+				"concentrate",
+				"manipulate",
+				"mental",
+				"nonlethal"
+			],
+			"traditions": [
+				"arcane",
+				"occult"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"W"
+				]
+			},
+			"entries": [
+				"You send the target's mind and body into overdrive, forcing it to become restless and hyperactive. During the duration, the target must {@action Stride|PC1}, {@action Fly|PC1}, or {@action Swim|PC1} at least once each turn or take {@damage 2d8} {@trait mental} damage at the end of its turn. The GM might decide to add additional move actions to the list for creatures that possess only a more unusual form of movement. The duration of this effect depends on the target's Will save.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The spell has no effect."
+						],
+						"Success": [
+							"The duration is 1 round."
+						],
+						"Failure": [
+							"The duration is 2 rounds."
+						],
+						"Critical Failure": [
+							"The duration is 4 rounds."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The damage increases by {@damage 2d8}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Animus Mine",
+			"source": "LODM",
+			"remaster": true,
+			"page": 256,
+			"level": 2,
+			"traits": [
+				"concentrate",
+				"manipulate",
+				"mental"
+			],
+			"traditions": [
+				"occult"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"savingThrow": {
+				"type": [
+					"W"
+				]
+			},
+			"duration": {
+				"number": 1,
+				"unit": "hour"
+			},
+			"entries": [
+				"You implant a mental mine within your psyche that detonates against anyone attempting to magically manipulate your thoughts. You can {@action Sustain|PC1} the spell to suppress the effects of the mine for 1 round to allow someone to safely use a {@trait mental} effect on you. You can {@action Dismiss|PC1} the spell.",
+				"The first creature that uses a magical mental effect against you triggers the animus mine, causing the spell to end. The animus mine deals {@damage 4d8} mental damage to the triggering creature, which must attempt a Will save.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The creature is unaffected."
+						],
+						"Success": [
+							"The creature takes half damage."
+						],
+						"Failure": [
+							"The creature takes full damage and is {@condition stunned|PC1} 1."
+						],
+						"Critical Failure": [
+							"The creature takes double damage and is stunned 1. You're unaffected by the triggering mental effect."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The damage increases by {@damage 2d8}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Anticipate Peril",
+			"source": "LODM",
+			"remaster": true,
+			"page": 256,
+			"level": 1,
+			"traits": [
+				"concentrate",
+				"manipulate",
+				"prediction"
+			],
+			"traditions": [
+				"arcane",
+				"occult"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature",
+			"duration": {
+				"number": 10,
+				"unit": "minute"
+			},
+			"entries": [
+				"You grant the target brief foresight. The target gains a +1 status bonus to its next initiative roll, after which the spell ends."
+			],
+			"heightened": {
+				"plusX": {
+					"2": [
+						"The status bonus increases by 1, to a maximum of +4 at 7th rank."
+					]
+				}
+			}
+		},
+		{
+			"name": "Arms Of Nature",
+			"source": "LODM",
+			"remaster": true,
+			"page": 271,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate",
+				"wood"
+			],
+			"domains": [
+				"wood|RoE"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "touch"
+			},
+			"targets": "wooden object or plant of at least 4 Bulk",
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"All wood, dead or alive, is your armory. When you {@action Cast a Spell||Cast this Spell}, you draw forth a +1 weapon of your choice from the target. The weapon must be 2 Bulk or less. This weapon is of the same material as the target."
+			],
+			"heightened": {
+				"X": {
+					"3": [
+						"The weapon is a {@i {@item Armor Potency||+1} {@item striking}} weapon."
+					],
+					"5": [
+						"The weapon is a {@i +2 striking} weapon."
+					],
+					"7": [
+						"The weapon is a {@i +3 greater striking} weapon."
+					]
+				}
+			}
+		},
+		{
+			"name": "Ash Form",
+			"source": "LODM",
+			"remaster": true,
+			"page": 287,
+			"focus": true,
+			"level": 6,
+			"traits": [
+				"uncommon",
+				"concentrate",
+				"focus",
+				"manipulate",
+				"oracle",
+				"polymorph"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You take the form of a cloud of minuscule ash particles. You gain {@ability fast healing} 3, resistance 10 to piercing and slashing damage, and immunity to {@condition Persistent Damage|PC1|bleed}, falling damage, and precision damage. You can't move through solid objects, but you can stream through tiny gaps as if they were difficult terrain. Any ability with the {@trait air} trait that involves blowing or shifting wind (such as {@spell gust of wind|PC1}) deals you {@damage 1d6} bludgeoning damage per rank of the spell each round you are in its area, in addition to its normal effects."
+			],
+			"heightened": {
+				"X": {
+					"9": [
+						"The resistance increases to 15."
+					]
+				}
+			}
+		},
+		{
+			"name": "Ashen Wind",
+			"source": "LODM",
+			"remaster": true,
+			"page": 286,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"concentrate",
+				"focus",
+				"manipulate",
+				"oracle"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 120
+			},
+			"area": {
+				"types": [
+					"Burst"
+				],
+				"entry": "10-foot burst"
+			},
+			"savingThrow": {
+				"type": [
+					"F"
+				]
+			},
+			"entries": [
+				"You conjure a swirling wind of ashes that blows through the area. Each creature in the area must attempt a Fortitude save or get the choking ash in its lungs.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Success": [
+							"The creature is unaffected."
+						],
+						"Failure": [
+							"The creature is {@condition sickened|PC1} 1."
+						],
+						"Critical Failure": [
+							"The creature is sickened 2."
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "Asterism",
+			"source": "LODM",
+			"remaster": true,
+			"page": 269,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"fire",
+				"focus",
+				"light",
+				"manipulate"
+			],
+			"domains": [
+				"star|LOGM"
+			],
+			"cast": {
+				"number": 3,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 150
+			},
+			"area": {
+				"types": [
+					"Line"
+				],
+				"entry": "five 30-foot lines"
+			},
+			"savingThrow": {
+				"type": [
+					"R"
+				],
+				"basic": true
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"Lines of burning starlight form a constellation around you. Draw five lines, one at a time; each line must anchor at you or a creature or object already connected to a previous line, and it must end at a creature or object within 30 feet of its anchor (possibly allowing the asterism to extend to its full 150-foot range). A creature that begins its turn in one of these lines or enters one of these lines on its turn takes {@damage 4d6} {@trait fire} damage (basic Reflex save). A creature can take this damage only once per turn, even if it moves through several lines. Targets that are part of the asterism do not take damage from it. If the distance between two targets (or you and a target) ever exceeds 30 feet, the line of starlight between the two breaks, and any lines that now no longer have a direct path back to you also break. You can {@action Dismiss|PC1} the spell."
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The damage increases by {@damage 1d6}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Befuddle",
+			"source": "LODM",
+			"remaster": true,
+			"page": 256,
+			"level": 1,
+			"traits": [
+				"concentrate",
+				"emotion",
+				"manipulate",
+				"mental"
+			],
+			"traditions": [
+				"arcane",
+				"occult"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"W"
+				]
+			},
+			"duration": {
+				"number": 1,
+				"unit": "round"
+			},
+			"entries": [
+				"You sow seeds of confusion in your target's mind, causing its actions and thoughts to become {@condition clumsy|PC1}.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The target is unaffected."
+						],
+						"Success": [
+							"The target is clumsy 1 and {@condition stupefied|PC1} 1."
+						],
+						"Failure": [
+							"The target is clumsy 2 and stupefied 2."
+						],
+						"Critical Failure": [
+							"The target is clumsy 3, stupefied 3, and {@condition confused|PC1}."
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "Benediction",
+			"source": "LODM",
+			"remaster": true,
+			"page": 256,
+			"level": 1,
+			"traits": [
+				"aura",
+				"concentrate",
+				"manipulate",
+				"mental"
+			],
+			"traditions": [
+				"divine"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"area": {
+				"types": [
+					"Emanation"
+				],
+				"entry": "15-foot emanation"
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"Divine protection helps protect your companions. You and your allies gain a +1 status bonus to AC while within the emanation. Once per round on subsequent turns, you can {@action Sustain|PC1} the spell to increase the emanation's radius by 10 feet. Benediction can counteract {@spell malediction|LODM}."
+			]
+		},
+		{
+			"name": "Bottle the Storm",
+			"source": "LODM",
+			"remaster": true,
+			"page": 267,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"electricity",
+				"focus",
+				"manipulate"
+			],
+			"domains": [
+				"lightning|LOGM"
+			],
+			"cast": {
+				"number": 1,
+				"unit": "reaction"
+			},
+			"trigger": "You would take electricity damage.",
+			"entries": [
+				"When lightning is turned against you, you store the charge safely within yourself, unleashing it when the time is right. You gain {@trait electricity} resistance 10 against the triggering effect. If you successfully prevent damage in this way, at any time during the spell's duration, you can spend a single action, which has the {@trait attack} trait, to expend the charge and make a spell attack against the AC of a target within 60 feet. This attack deals electricity damage equal to the damage prevented by bottle the storm. If you Cast {@i bottle the storm} a second time before the original duration elapses, or if you do not make this attack within 1 minute, the stored charge dissipates harmlessly."
+			],
+			"heightened": {
+				"X": {
+					"7": [
+						"The resistance increases to 15, and you can immediately make the spell attack granted by {@i bottle the storm} as part of the reaction used to Cast the Spell."
+					],
+					"10": [
+						"The resistance increases to 20, and you can immediately make the spell attack granted by {@i bottle the storm} as part of the reaction used to Cast the Spell."
+					]
+				}
+			}
+		},
+		{
+			"name": "Buzzing Bites",
+			"source": "LODM",
+			"remaster": true,
+			"page": 299,
+			"level": 1,
+			"traits": [
+				"rare",
+				"cantrip",
+				"hex",
+				"manipulate",
+				"witch"
+			],
+			"subclass": {
+				"Patron|Witch|PC1": [
+					"Mosquito Witch|LODM"
+				]
+			},
+			"cast": {
+				"number": 1,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"F"
+				]
+			},
+			"duration": {
+				"sustained": true,
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You evoke buzzing and crawling insects to climb onto a foe's body and bite, dealing {@damage 1d4} piercing damage and potentially sickening the foe, depending on its Fortitude save. Once this spell ends, the target becomes temporarily immune for 1 minute.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The target is unaffected."
+						],
+						"Success": [
+							"The target takes half damage."
+						],
+						"Failure": [
+							"The target takes full damage."
+						],
+						"Critical Failure": [
+							"The target takes double damage and is {@condition sickened|PC1} 1 by the crawling insects. The sickened value can't be reduced below 1 while the spell is active."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The damage increases by {@damage 1d4}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Charged Javelin",
+			"source": "LODM",
+			"remaster": true,
+			"page": 267,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"attack",
+				"cleric",
+				"concentrate",
+				"electricity",
+				"focus",
+				"manipulate"
+			],
+			"domains": [
+				"lightning|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 60
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"AC"
+				]
+			},
+			"entries": [
+				"You fire a javelin of electricity that leaves a charged field around its target. Make a spell attack against the target's AC. The javelin deals {@damage 1d6} electricity damage and 1 {@condition Persistent Damage|PC1|persistent electricity damage}. As long as the target is taking persistent damage from this spell, creatures gain a +1 status bonus to attack rolls with {@trait metal|RoE} weapons or {@trait electricity} effects against the target, and the target takes a \u20131 status penalty to saves against electricity effects.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The javelin deals double damage, both initial and persistent."
+						],
+						"Success": [
+							"The javelin deals full damage."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The initial damage increases by {@damage 1d6}, and the persistent damage increases by 1."
+					]
+				}
+			}
+		},
+		{
+			"name": "Chastising Retort",
+			"source": "LODM",
+			"remaster": true,
+			"page": 267,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"mental"
+			],
+			"domains": [
+				"naga|AoE5"
+			],
+			"cast": {
+				"number": 1,
+				"unit": "reaction"
+			},
+			"trigger": "A creature within range attempts a Deception check to Lie or Feint.",
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "the triggering creature",
+			"savingThrow": {
+				"type": [
+					"W"
+				]
+			},
+			"entries": [
+				"You unleash some choice words empowered with divine might. The creature takes {@damage 2d6} {@trait mental} damage and must attempt a Will save.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The creature is unaffected.",
+							"{@b Success} The creature takes half damage.",
+							"{@b Failure} The creature takes full damage and is {@condition stupefied|PC1} 1 for {@damage 1d4} rounds.",
+							"{@b Critical Failure} As failure, but the creature takes double damage and is stupefied 2 for {@damage 1d4} rounds."
+						]
+					}
+				},
+				"The creature can immediately choose to reveal the truth about its deception as a free action to immediately recover Hit Points equal to the mental damage it took and lose the stupefied condition from the spell. If it does, it quickly notes that its words and actions were lies, though it might need more time to explain the proper truth. If the creature used Deception to successfully Feint and it reveals the truth in this way, the target of the creature's Feint is no longer {@condition off-guard|PC1} due to the successful Feint."
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The damage increases by {@damage 2d6}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Cloak of Light",
+			"source": "LODM",
+			"remaster": true,
+			"page": 256,
+			"level": 4,
+			"traits": [
+				"concentrate",
+				"healing",
+				"light",
+				"manipulate",
+				"vitality"
+			],
+			"traditions": [
+				"divine",
+				"primal"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"duration": {
+				"sustained": true,
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You surround yourself in holy light that restores the living and rebuffs undead. You glow with bright light in a 30-foot radius and dim light to the next 30 feet. Living creatures that begin their turn adjacent to you recover {@damage 4d6} Hit Points. {@trait Undead} creatures that begin their turn adjacent to you take {@damage 4d6} {@trait vitality|PC1} damage (basic Fortitude save)."
+			],
+			"heightened": {
+				"plusX": {
+					"2": [
+						"The healing increases by {@damage 2d6}, and the damage to undead increases by {@damage 2d6}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Clouded Focus",
+			"source": "LODM",
+			"remaster": true,
+			"page": 264,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate"
+			],
+			"domains": [
+				"disorientation|LODM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"W"
+				]
+			},
+			"duration": {
+				"unit": "special",
+				"entry": "varies"
+			},
+			"entries": [
+				"You sharpen a creature's senses, though more distant objects become hazy, indistinct, or muted to it. The target gains a +1 status bonus to Perception checks attempted with any of its precise senses. Furthermore, any imprecise senses the target has are sharpened to precise senses (though they don't receive the status bonus). However, the target can't perceive anything beyond a range of 20 feet with any of its senses. The duration is determined by the target's Will save. You can allow allies to choose the outcome instead of attempting a saving throw.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The target is unaffected."
+						],
+						"Success": [
+							"The target is affected for 1 round."
+						],
+						"Failure": [
+							"The target is affected for 1 minute."
+						],
+						"Critical Failure": [
+							"As failure, but the target can't perceive anything beyond a range of 10 feet."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"X": {
+					"3": [
+						"You can target up to 2 creatures."
+					],
+					"6": [
+						"You can target up to 4 creatures."
+					]
+				}
+			}
+		},
+		{
+			"name": "Confront Selves",
+			"source": "LODM",
+			"remaster": true,
+			"page": 266,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate",
+				"mental"
+			],
+			"domains": [
+				"introspection|BL6"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"W"
+				],
+				"basic": true
+			},
+			"duration": {
+				"sustained": true,
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You show the target the spiraling web of actions and consequences that is their life and the changes wrought by these decisions upon themselves and those around them. These events swirl around the target like shards of broken pottery. When you {@action Cast a Spell||Cast} or {@action Sustain|PC1} this Spell, you force the target to confront an alternate permutation of themselves, witnessing the events of their life as if they'd chosen another path. They take {@damage 4d6} {@trait mental} damage (basic Will save) and are {@condition clumsy|PC1} 1 until the beginning of your next turn. On a critical success, the spell ends."
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The damage increases by {@damage 1d6}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Cup of Dust",
+			"source": "LODM",
+			"remaster": true,
+			"page": 257,
+			"level": 3,
+			"traits": [
+				"concentrate",
+				"curse",
+				"manipulate"
+			],
+			"traditions": [
+				"arcane",
+				"occult",
+				"primal"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 living creature",
+			"savingThrow": {
+				"type": [
+					"F"
+				]
+			},
+			"duration": {
+				"number": 1,
+				"unit": "day"
+			},
+			"entries": [
+				"You curse the target with a thirst no drink can quench. You can {@action Dismiss|PC1} the spell. The target must attempt a Fortitude save.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The creature is unaffected and is temporarily immune for 1 hour."
+						],
+						"Success": [
+							"The creature is {@condition fatigued|PC1} for 1 round."
+						],
+						"Failure": [
+							"The creature is immediately afflicted by thirst as if it hadn't had a drink in days. It becomes fatigued and takes {@damage 1d4} damage each hour that can't be healed until it quenches its thirst. No amount of drinking can quench the creature's thirst during the spell's duration."
+						],
+						"Critical Failure": [
+							"As failure, but the creature takes {@damage 2d4} damage each hour."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"3": [
+						"The thirst becomes more unbearable, increasing the damage each hour by {@damage 1d4}, or by {@damage 2d4} on a critical failure."
+					]
+				}
+			}
+		},
+		{
+			"name": "Delay Consequence",
+			"source": "LODM",
+			"remaster": true,
+			"page": 270,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"focus",
+				"manipulate"
+			],
+			"domains": [
+				"time|LOGM"
+			],
+			"cast": {
+				"number": 1,
+				"unit": "reaction"
+			},
+			"trigger": "A creature or object within range is hit by an attack.",
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "the triggering creature or object",
+			"duration": {
+				"number": 1,
+				"unit": "round"
+			},
+			"entries": [
+				"You transpose the moment that the target would be injured to a point later in its timestream. Roll damage normally, but do not reduce Hit Points or apply any other effects of the attack until the spell's duration has elapsed. When the spell ends, the target is immediately affected by the attack, taking damage and being affected by any additional effects. You can {@action Dismiss|PC1} this spell."
+			]
+		},
+		{
+			"name": "Diamond Dust",
+			"source": "LODM",
+			"remaster": true,
+			"page": 263,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"aura",
+				"cleric",
+				"cold",
+				"concentrate",
+				"focus",
+				"manipulate"
+			],
+			"domains": [
+				"cold|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"area": {
+				"types": [
+					"Emanation"
+				],
+				"entry": "15-foot emanation"
+			},
+			"savingThrow": {
+				"type": [
+					"F"
+				],
+				"basic": true
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You supercool the nearby air, forming a cloud of dancing ice crystals in an emanation around you. A creature other than you that enters the area or ends its turn within the area takes {@damage 2d6} {@trait cold} damage. A creature can take this damage only once per turn. The crystals scatter and refract light; if a light effect enters diamond dust's area, any creatures targeted by that effect gain a +2 status bonus to AC and saves against it. While the spell persists, you can activate or deactivate this aura by {@action Sustain|PC1|Sustaining} the spell. You can {@action Dismiss|PC1} this spell."
+			],
+			"heightened": {
+				"plusX": {
+					"2": [
+						"The damage increases by {@damage 1d6}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Divine Plagues",
+			"source": "LODM",
+			"remaster": true,
+			"page": 268,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"disease",
+				"focus",
+				"manipulate"
+			],
+			"domains": [
+				"plague|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 15
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"F"
+				]
+			},
+			"entries": [
+				"Your deity sends wracking plagues. The target must attempt a Fortitude save. When you {@action Cast a Spell||Cast the Spell}, decide whether the disease inflicts the {@condition clumsy|PC1}, {@condition enfeebled|PC1}, or {@condition stupefied|PC1} condition.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Success": [
+							"The target is unaffected.",
+							"{@b Failure} The target is afflicted with stage 1 divine plague.",
+							"{@b Critical Failure} The target is afflicted with stage 2 divine plague."
+						]
+					}
+				},
+				"{@b Divine Plague} (disease) {@b Level 1}; Stage 1 clumsy 1, enfeebled 1, or stupefied 1 (1 round); {@b Stage 2} {@condition slowed|PC1} 1 and clumsy 1, enfeebled 1, or stupefied 1 (1 round); {@b Stage 3} clumsy 1, enfeebled 1, or stupefied 1 and the target can't recover from the condition until they are cured (1 day)"
+			],
+			"heightened": {
+				"X": {
+					"5": [
+						"The divine plague disease gains the {@trait virulent} trait. The condition value for the clumsy, enfeebled, or stupefied condition is 2 instead of 1."
+					]
+				}
+			}
+		},
+		{
+			"name": "Door to Beyond",
+			"source": "LODM",
+			"remaster": true,
+			"page": 268,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus"
+			],
+			"domains": [
+				"nothingness|LODM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 5
+			},
+			"area": {
+				"types": [
+					"Burst"
+				],
+				"entry": "20-foot burst"
+			},
+			"savingThrow": {
+				"type": [
+					"F"
+				]
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"Striking at thin air, you create hairline cracks in an unoccupied adjacent space that lead somewhere outside reality. Air rushes through the cracks, drawing Large or smaller creatures and objects of light Bulk or less toward the center. Large or smaller creatures in the area must attempt a Fortitude save at the start of their turn; creatures that move into the area must attempt the save upon entering. The cracks of the door to beyond are too thin for anything to fully slip through, but decompressive effects deal {@damage 4d6} slashing damage to any creature or object that ends its turn adjacent to the door. You are unaffected by your own door to beyond. You can {@action Dismiss|PC1} the spell.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Success": [
+							"The creature is unaffected."
+						],
+						"Failure": [
+							"The creature is pulled 10 feet toward the door."
+						],
+						"Critical Failure": [
+							"The creature is pulled 20 feet toward the door."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The damage increases by {@damage 1d6}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Draconic Barrage",
+			"source": "LODM",
+			"remaster": true,
+			"page": 264,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate"
+			],
+			"domains": [
+				"dragon|LODM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You shape energy into a small group of tiny dragons (or other serpentine creatures) that flit around you. Choose {@trait fire}, {@trait force}, {@trait mental}, or {@trait spirit} damage when you {@action Cast a Spell||Cast the Spell}. For the duration of the spell, your Strikes with weapons or unarmed attacks deal 1 additional damage of the chosen type, as the dragons add their energy to your attacks. You can {@action Sustain|PC1} the spell to change the damage type. In addition, you can Sustain the spell to have the dragons fly off to bombard a creature within 60 feet. That creature takes {@damage 2d4} damage of the chosen type (basic Reflex save). Once the dragons have been used in this way, they wink out of existence and the spell ends."
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The additional amount of damage from the dragons increases by 1 and the damage dealt by the dragons' bombardment increases by {@damage 2d4}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Dust Storm",
+			"source": "LODM",
+			"remaster": true,
+			"page": 265,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"air",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate",
+				"nonlethal"
+			],
+			"domains": [
+				"dust|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 120
+			},
+			"area": {
+				"types": [
+					"Burst"
+				],
+				"entry": "20-foot burst"
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You call forth a swirling storm of dust. The dust storm obscures vision, as the effects of mist. The dust also makes the air unbreathable; creatures in the area must hold their breath, though wearing a scarf or similar clothing over the mouth increases the time the creature can hold its breath by 5 rounds. Creatures entering or starting their turn in the dust storm take {@damage 1d6} slashing damage. Creatures that have the {@trait water} trait or that are made primarily of liquid take double damage."
+			],
+			"heightened": {
+				"plusX": {
+					"2": [
+						"The damage increases by {@damage 1d6}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Dutiful Challenge",
+			"source": "LODM",
+			"remaster": true,
+			"page": 265,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate"
+			],
+			"domains": [
+				"duty|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"W"
+				]
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"As you challenge an enemy, you take some of its attention away from your allies. The target takes a \u20131 status penalty to attack rolls, damage rolls, and skill checks against creatures other than you, and you take a \u20131 status penalty to attack rolls, damage rolls, and skill checks against creatures other than the target. Each time a creature other than you uses a hostile action that affects the challenged enemy, the enemy can attempt a Will save. On a success, the enemy no longer takes the penalty against that creature. You can {@action Dismiss|PC1} the spell, and it ends automatically if you or the target is defeated"
+			],
+			"heightened": {
+				"plusX": {
+					"3": [
+						"The status penalties increase by 1."
+					]
+				}
+			}
+		},
+		{
+			"name": "Ectoplasmic Interstice",
+			"source": "LODM",
+			"remaster": true,
+			"page": 269,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate"
+			],
+			"domains": [
+				"soul|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"area": {
+				"types": [
+					"Burst"
+				],
+				"entry": "15-foot burst"
+			},
+			"duration": {
+				"sustained": true,
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You force the mortal Universe and Ethereal Planes to partially merge, creating a zone that causes incorporeal and spiritual entities to take on many of the aspects of corporeal creatures. Within the area of effect, {@trait incorporeal|B1} creatures can't pass through solid objects or corporeal creatures, and they can manipulate and attempt Strength-based checks against physical creatures and objects. An incorporeal PC or other creature with a normal Strength modifier simply uses that modifier, but if the creature had a Strength modifier of \u20135, like most incorporeal monsters, it uses a +4 modifier instead, increasing its {@skill Athletics|PC1} modifier by 9 accordingly. Attacks against creatures that are within the area overcome resistances as if they were by {@item ghost touch} weapons."
+			]
+		},
+		{
+			"name": "Eject Soul",
+			"source": "LODM",
+			"remaster": true,
+			"page": 269,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"incapacitation",
+				"manipulate"
+			],
+			"domains": [
+				"soul|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "touch"
+			},
+			"targets": "1 living creature that has a soul",
+			"savingThrow": {
+				"type": [
+					"F"
+				]
+			},
+			"entries": [
+				"Your touch disrupts the connection between body and soul, possibly forcing the soul out of the body altogether. The target must attempt a Fortitude save. You can allow allies to choose the degree of success instead of rolling a saving throw.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Success": [
+							"The target is unaffected."
+						],
+						"Failure": [
+							"The target is {@condition stunned|PC1} 1 as its soul briefly loses its connection to their body."
+						],
+						"Critical Failure": [
+							"The target's soul exits its body and the target's body becomes {@condition stunned|PC1} for 1 round. While their body is stunned in this way, the target remains fully aware in soul form; they simply can't consciously move their body (though the body makes basic instinctual defensive movements). The target's soul has the {@trait incorporeal|B1} trait, is {@condition invisible|PC1}, and has a fly Speed of 60 feet. It can't {@trait attack}, {@action Cast a Spell||cast spells}, or attempt any skill checks that require a physical body, and it must always maintain line of effect to the target's body. When the target's body ceases being stunned, the target's soul instantly returns to their body as the target wakes."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"3": [
+						"If a willing ally chooses to critically fail, they can stay in soul form for 1 additional round."
+					]
+				}
+			}
+		},
+		{
+			"name": "Empty Inside",
+			"source": "LODM",
+			"remaster": true,
+			"page": 268,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"mental"
+			],
+			"domains": [
+				"nothingness|LODM"
+			],
+			"cast": {
+				"number": 1,
+				"unit": "action"
+			},
+			"entries": [
+				"You inject a sliver of the void into your mind, momentarily remaking it into a bleak and empty place. Attempt a counteract check against one {@trait emotion} effect affecting you."
+			],
+			"heightened": {
+				"X": {
+					"5": [
+						"You can attempt counteract checks against any number of emotion effects affecting you."
+					]
+				}
+			}
+		},
+		{
+			"name": "Endure",
+			"source": "LODM",
+			"remaster": true,
+			"page": 257,
+			"level": 1,
+			"traits": [
+				"concentrate",
+				"manipulate"
+			],
+			"traditions": [
+				"arcane",
+				"occult"
+			],
+			"cast": {
+				"number": 1,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "touch"
+			},
+			"targets": "1 creature",
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You invigorate the touched creature's mind and urge it to press on. You grant the touched creature 5 temporary Hit Points that last for 1 minute."
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The temporary Hit Points increase by 5."
+					]
+				}
+			},
+			"miscTags": [
+				"THP"
+			]
+		},
+		{
+			"name": "Entreat Spirit",
+			"source": "LODM",
+			"remaster": true,
+			"page": 295,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"concentrate",
+				"focus",
+				"manipulate"
+			],
+			"cast": {
+				"number": 1,
+				"unit": "action"
+			},
+			"requirements": "You must be Bonded with a Spirit",
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You invite a spirit you've bonded with to bolster your mind. You gain a +1 status bonus to an Intelligence-, Wisdom-, or Charisma-based skill of your choice. Additionally, you gain a +1 status bonus to saving throws against {@trait curse}, {@trait death}, {@trait emotion}, and {@trait fear} effects."
+			],
+			"heightened": {
+				"X": {
+					"4": [
+						"The status bonus to the skill and your saving throws increases to +2."
+					],
+					"8": [
+						"The status bonus to the skill and your saving throws increases to +3."
+					]
+				}
+			}
+		},
+		{
+			"name": "Entreat the Many",
+			"source": "LODM",
+			"remaster": true,
+			"page": 295,
+			"focus": true,
+			"level": 6,
+			"traits": [
+				"uncommon",
+				"concentrate",
+				"focus",
+				"manipulate"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"area": {
+				"types": [
+					"Emanation"
+				],
+				"entry": "10-foot emanation"
+			},
+			"entries": [
+				"You manifest echoes of all the spirits you've ever bonded with at once, in a spiraling cyclone of colorful forms. They deal {@damage 8d8} {@trait force} damage to each enemy in the area, with a basic Fortitude save. Additionally, creatures that critically fail the save are knocked {@condition prone|PC1}."
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The damage increases by {@damage 1d8}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Ephemeral Hazards",
+			"source": "LODM",
+			"remaster": true,
+			"page": 264,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"illusion",
+				"manipulate",
+				"mental",
+				"visual"
+			],
+			"domains": [
+				"disorientation|LODM"
+			],
+			"cast": {
+				"number": 3,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 60
+			},
+			"area": {
+				"types": [
+					"Misc."
+				],
+				"entry": "four 10-foot-by\u201310-foot spaces"
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You create illusory hazards, such as spinning blades or a puddle of acid, in four 10-foot-by\u201310-foot spaces within range. The hazards are merely a mental projection, and a creature receives a Will save each time it touches a hazard or is occupying one's space at the start of its turn. Depending on the result, the creature takes {@damage 4d6} {@trait mental} damage and might have difficulty moving through the area. A creature can take this damage only once per turn, even if it moves through several hazards. Choose bludgeoning, slashing, piercing, {@trait acid}, {@trait cold}, {@trait electricity}, {@trait fire}, or {@trait sonic} damage when you Cast ephemeral hazards; resistances and weaknesses to those damage types apply if the target thinks they do, as judged by the GM. You can freely choose the appearance and damage type of each hazard as long as its appearance reflects the type of damage it deals (for instance, a hazard that deals piercing damage might take the form of sharpened spikes).",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The creature is unaffected by the hazards and no longer needs to attempt Will saves against them."
+						],
+						"Success": [
+							"The creature realizes the hazards aren't real but still takes half damage from them; on future Will saves against the hazards, the creature continues to use this result unless it rolls a critical success."
+						],
+						"Failure": [
+							"The target takes full damage and treats the square as difficult terrain."
+						],
+						"Critical Failure": [
+							"The target takes double damage and can't pass through a square containing a hazard."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The damage increases by {@damage 1d6}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Expeditious Excavation",
+			"source": "LODM",
+			"remaster": true,
+			"page": 257,
+			"level": 2,
+			"traits": [
+				"concentrate",
+				"earth",
+				"manipulate"
+			],
+			"traditions": [
+				"arcane",
+				"primal"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "touch"
+			},
+			"area": {
+				"types": [
+					"Misc."
+				],
+				"entry": "cube of dirt 5 feet across or smaller"
+			},
+			"entries": [
+				"You remove loose dirt, dust, gravel, sand, and the like (though not solid stone) up to the size of a 5-foot cube. Any Medium or smaller creature standing atop the earth when the spell is cast must attempt a Reflex save or {@skill Acrobatics|PC1} check.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Success": [
+							"The creature is unaffected and can choose to either descend the pit without damage or move to the nearest available space of its choice."
+						],
+						"Failure": [
+							"The creature falls {@condition prone|PC1} in the nearest available space of its choice or falls into the pit if it prefers."
+						],
+						"Critical Failure": [
+							"The creature falls into the pit excavated by the spell and lands prone, taking falling damage as normal."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"2": [
+						"The spell can excavate an additional 5-foot cube of earth. If you excavate all four 5-foot cubes beneath a Large creature, it must attempt a Reflex save or Acrobatics check, as above."
+					]
+				}
+			}
+		},
+		{
+			"name": "Fallow Field",
+			"source": "LODM",
+			"remaster": true,
+			"page": 263,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate",
+				"void"
+			],
+			"domains": [
+				"decay|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 60
+			},
+			"area": {
+				"types": [
+					"Burst"
+				],
+				"entry": "15-foot burst"
+			},
+			"savingThrow": {
+				"type": [
+					"W"
+				]
+			},
+			"duration": {
+				"sustained": true,
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"A sickly yellow light fills the area as entropic forces prevent {@trait healing}. When a creature within the area would regain Hit Points, such as from a healing effect or an ability like {@ability fast healing} or {@ability regeneration}, it must attempt a Will save.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The creature regains the full number of Hit Points that would be restored by the healing effect and is temporarily immune for 1 minute."
+						],
+						"Success": [
+							"The creature regains the full number of Hit Points that would be restored."
+						],
+						"Failure": [
+							"The creature regains only half the number of Hit Points that would be restored."
+						],
+						"Critical Failure": [
+							"The creature doesn't regain Hit Points from the healing effect."
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "Fear the Sun",
+			"source": "LODM",
+			"remaster": true,
+			"page": 257,
+			"level": 2,
+			"traits": [
+				"concentrate",
+				"manipulate"
+			],
+			"traditions": [
+				"arcane",
+				"divine",
+				"occult",
+				"primal"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"F"
+				]
+			},
+			"entries": [
+				"You cause the creature's vision to become particularly sensitive. The creature must attempt a Fortitude save. The creature is then temporarily immune for 1 minute.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The creature is unaffected"
+						],
+						"Success": [
+							"The creature is {@condition dazzled|PC1} for 1 round."
+						],
+						"Failure": [
+							"The creature is dazzled for 1 minute."
+						],
+						"Critical Failure": [
+							"The creature gains {@ability light blindness} for 1 minute. If the creature is already exposed to bright light, it immediately becomes {@condition blinded|PC1} until the end of its next turn, as it isn't acclimated to its newly acquired light blindness."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"X": {
+					"6": [
+						"You can target up to 10 creatures."
+					]
+				}
+			}
+		},
+		{
+			"name": "Fearful Feast",
+			"source": "LODM",
+			"remaster": true,
+			"page": 262,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"fear",
+				"focus",
+				"manipulate",
+				"mental"
+			],
+			"domains": [
+				"abomination|AV3"
+			],
+			"cast": {
+				"number": 1,
+				"unit": "reaction"
+			},
+			"trigger": "A creature within range becomes frightened.",
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "the triggering creature",
+			"savingThrow": {
+				"type": [
+					"W"
+				]
+			},
+			"duration": {
+				"unit": "special",
+				"entry": "varies"
+			},
+			"entries": [
+				"You open your mouth wide and inhale sharply; you draw in the bravery, self-confidence, and hope to which the {@condition frightened|PC1} target clings and then strip away the target's false assumption that these fragile emotions can save them from the oblivion of terror. You deal {@damage 6d4} {@trait mental} damage to the creature, which must attempt a Will saving throw.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The creature is unaffected."
+						],
+						"Success": [
+							"The creature takes half damage."
+						],
+						"Failure": [
+							"The creature takes full damage; you regain Hit Points equal to half the damage the target takes."
+						],
+						"Critical Failure": [
+							"The creature's frightened condition increases by 1 (to a maximum of frightened 4) and it takes double damage; you regain Hit Points equal to half the damage the target takes."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The damage increases by {@damage 1d4}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Feast of Ashes",
+			"source": "LODM",
+			"remaster": true,
+			"page": 257,
+			"level": 2,
+			"traits": [
+				"concentrate",
+				"curse",
+				"manipulate"
+			],
+			"traditions": [
+				"arcane",
+				"occult",
+				"primal"
+			],
+			"cast": {
+				"number": 3,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 living creature",
+			"savingThrow": {
+				"type": [
+					"F"
+				]
+			},
+			"duration": {
+				"number": 7,
+				"unit": "day",
+				"entry": "1 week"
+			},
+			"entries": [
+				"You curse the target with a hunger no food can sate. You can {@action Dismiss|PC1} the spell. The target must attempt a Fortitude save.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The creature is unaffected and is temporarily immune for 1 hour."
+						],
+						"Success": [
+							"The creature is {@condition fatigued|PC1} for 1 round."
+						],
+						"Failure": [
+							"The creature is immediately afflicted by hunger as if it hadn't eaten food in days. It becomes fatigued and takes {@damage 1d4} damage each day that can't be healed until it sates its hunger. No amount of eating can sate the creature's hunger during the spell's duration."
+						],
+						"Critical Failure": [
+							"As failure, but the creature takes {@damage 2d4} damage each day from unbearable hunger."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The hunger becomes more intolerable, increasing the damage each day by {@damage 1d4}, or by {@damage 2d4} on a critical failure."
+					]
+				}
+			}
+		},
+		{
+			"name": "Font of Serenity",
+			"source": "LODM",
+			"remaster": true,
+			"page": 268,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"emotion",
+				"focus",
+				"manipulate",
+				"mental"
+			],
+			"domains": [
+				"repose|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"area": {
+				"types": [
+					"Burst"
+				],
+				"entry": "15-foot burst"
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"A divine beacon radiates serenity, soothing nearby allies. Allies within the area gain a +1 status bonus to saving throws against {@trait emotion} effects. An ally can touch the font at the center of the burst as an {@action Interact|PC1} action; if they do so, the spell attempts to counteract one emotion effect affecting the ally of the ally's choice, after which that emotion effect is temporarily immune for 1 day. If the spell succeeds at the counteract check, it removes the emotion effect from your ally, though not from any other creatures the effect might be affecting."
+			],
+			"heightened": {
+				"plusX": {
+					"4": [
+						"The bonus increases by 1."
+					]
+				}
+			}
+		},
+		{
+			"name": "Foul Miasma",
+			"source": "LODM",
+			"remaster": true,
+			"page": 268,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"disease",
+				"focus",
+				"manipulate"
+			],
+			"domains": [
+				"plague|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature affected by a disease",
+			"savingThrow": {
+				"type": [
+					"W"
+				]
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You multiply the disease within a creature, drawing it into an infectious mist outside their body where it can spread to other creatures. The target must attempt a Will save. If the target is willing, it can choose to take the effects of critical failure.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The target receives the benefit of a successful save against the lowest-level disease affecting it."
+						],
+						"Success": [
+							"The target is unaffected."
+						],
+						"Failure": [
+							"One randomly chosen disease affecting the target fills the air in a 15-foot emanation centered on the target. For the spell's duration, any creature that enters or ends its turn within the area is exposed to that disease."
+						],
+						"Critical Failure": [
+							"As failure, except the miasma contains all the diseases affecting the target."
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "Fungal Hyphae",
+			"source": "LODM",
+			"remaster": true,
+			"page": 257,
+			"level": 2,
+			"traits": [
+				"concentrate",
+				"fungus",
+				"manipulate"
+			],
+			"traditions": [
+				"primal"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"Thin hyphae grow from your feet and plunge into the earth, creating a symbiotic fungal network that attaches to plants within 30 feet and connects you to their root systems. You gain an imprecise tremorsense, allowing you to sense anything directly touching plants within that distance. If you move, the hyphae snap, and the spell ends."
+			],
+			"heightened": {
+				"X": {
+					"4": [
+						"You can control plants in the area to a small degree, allowing you to make Strikes with tree branches, exposed roots, or similarly solid plants. To do so, you use a Strike action, but you can Strike any creature you can detect with your tremorsense. These are spell attacks that deal {@damage 3d8} bludgeoning damage. Unusual plants, such as thorny vines, might deal a different type of damage at the GM's discretion. You can't make any other attacks through these plants, or take any other actions through them, other than these Strikes."
+					],
+					"6": [
+						"As 4th rank, but you can use other simple {@trait manipulate} actions through the plants, including having a branch pick an object up or open a door, though more complex actions, such as picking a lock or {@action Disable a Device|PC1|disabling a trap}, remain impossible."
+					]
+				}
+			}
+		},
+		{
+			"name": "Ghostly Transcription",
+			"source": "LODM",
+			"remaster": true,
+			"page": 266,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate",
+				"visual"
+			],
+			"domains": [
+				"glyph|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature",
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"Glowing letters assemble in the air, providing a transcription of the target's speech in all languages you speak. For the spell's duration, any words spoken aloud by the target are spelled out in letters in front of them. When you {@action Cast a Spell||Cast the Spell}, you can choose whether these letters are visible to all creatures or only certain creatures you specify. Any words the target mouths silently are similarly spelled out, allowing the target to communicate silently or in areas where sound doesn't carry. This even allows the target to utter the incantations necessary for spells in such areas, but only if you choose to make the letters visible to all creatures. Furthermore, any of the target's {@trait auditory} abilities can affect creatures even in areas where sound doesn't carry as long as you have made the glyphs visible to them and they have line of sight to the target; in this case, they gain the {@trait visual} trait. You can {@action Dismiss|PC1} the spell."
+			]
+		},
+		{
+			"name": "Glamorize",
+			"source": "LODM",
+			"remaster": true,
+			"page": 258,
+			"level": 1,
+			"traits": [
+				"cantrip",
+				"concentrate",
+				"manipulate"
+			],
+			"traditions": [
+				"arcane",
+				"divine",
+				"occult",
+				"primal"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"duration": {
+				"number": 1,
+				"unit": "hour"
+			},
+			"entries": [
+				"Using simple magical gestures, you alter a minor detail of your appearance (add or remove highlights to your hair color, apply or remove cosmetics, add polish or accessories to your nails, etc.) or create a small environmental effect that's confined to your person (adjust surrounding lighting to favor your good side, cause a brief wind to make your hair blow dramatically, make a small chime occur as you smile, etc.). While the spell is active, you can {@action Sustain|PC1} it to make further adjustments. The changes persist until the spell's duration ends.",
+				"At the GM's discretion, such alterations might grant a +1 status bonus to certain tasks, such as {@action Impersonate|PC1} or {@action Perform|PC1}."
+			]
+		},
+		{
+			"name": "Guided Introspection",
+			"source": "LODM",
+			"remaster": true,
+			"page": 266,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate",
+				"mental"
+			],
+			"domains": [
+				"introspection|BL6"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 willing creature",
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You guide the target in examining their innermost feelings, their behaviors, and the motivations behind their actions, granting them clarity and insight. The target gains a +1 status bonus to saving throws against {@trait emotion} and {@trait fear}. If the target would become {@condition confused|PC1} during the spell's duration, they reduce the duration of the confused condition by 1 round, to a minimum of 1 round. If the target would become {@condition frightened|PC1} or {@condition stupefied|PC1}, they reduce the value of the frightened or stupefied condition by 1, to a minimum of 1. Once any of these conditions occur, the spell ends."
+			],
+			"heightened": {
+				"X": {
+					"4": [
+						"The status bonus increases to +2."
+					]
+				}
+			}
+		},
+		{
+			"name": "Incendiary Ashes",
+			"source": "LODM",
+			"remaster": true,
+			"page": 286,
+			"focus": true,
+			"level": 3,
+			"traits": [
+				"uncommon",
+				"concentrate",
+				"fire",
+				"focus",
+				"manipulate",
+				"oracle"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 120
+			},
+			"area": {
+				"types": [
+					"Burst"
+				],
+				"entry": "20-foot burst"
+			},
+			"savingThrow": {
+				"type": [
+					"F"
+				]
+			},
+			"entries": [
+				"A cloud of magical ashes descends upon creatures in the area. The ashes scour flesh and linger in the wounds, igniting upon the slightest flicker of flame. Creatures in the area take {@damage 4d6} slashing damage and must attempt a Fortitude save.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The creature is unaffected."
+						],
+						"Success": [
+							"The creature takes half damage and has weakness to {@trait fire} 3 until the start of its next turn."
+						],
+						"Failure": [
+							"The creature takes full damage and has weakness to fire 3 for 1 minute. If the creature is killed by fire during this time it's reduced to ashes, though its gear remains."
+						],
+						"Critical Failure": [
+							"As failure, except the creature takes double damage."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The slashing damage increases by {@damage 2d6} and weakness to fire increases by 1."
+					]
+				}
+			}
+		},
+		{
+			"name": "Lament",
+			"source": "LODM",
+			"remaster": true,
+			"page": 269,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"auditory",
+				"cleric",
+				"concentrate",
+				"emotion",
+				"focus",
+				"manipulate",
+				"mental"
+			],
+			"domains": [
+				"sorrow|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"area": {
+				"types": [
+					"Cone"
+				],
+				"entry": "30-foot cone"
+			},
+			"savingThrow": {
+				"type": [
+					"W"
+				],
+				"basic": true
+			},
+			"entries": [
+				"You let out your negative emotions in a guttural wail that shakes your enemies' hearts and deals {@damage 1d8} {@trait mental} damage (basic Will save) to each creature in the area. If you have any harmful conditions imposed by {@trait emotion} effects, lament deals additional mental damage equal to the counteract rank of the highest-level effect."
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The damage increases by {@damage 1d8}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Liberating Command",
+			"source": "LODM",
+			"remaster": true,
+			"page": 258,
+			"level": 1,
+			"traits": [
+				"auditory",
+				"concentrate",
+				"manipulate"
+			],
+			"traditions": [
+				"occult"
+			],
+			"cast": {
+				"number": 1,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 60
+			},
+			"targets": "1 creature",
+			"entries": [
+				"You call out a liberating cry, urging an ally to break free of an effect that holds them in place. If the target is {@condition grabbed|PC1}, {@condition immobilized|PC1}, or {@condition restrained|PC1}, it can immediately use a reaction to attempt to {@action Escape|PC1}."
+			]
+		},
+		{
+			"name": "Lift Nature's Caul",
+			"source": "LODM",
+			"remaster": true,
+			"page": 262,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"fear",
+				"focus",
+				"manipulate",
+				"visual"
+			],
+			"domains": [
+				"abomination|AV3"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"area": {
+				"types": [
+					"Emanation"
+				],
+				"entry": "5-foot emanation"
+			},
+			"savingThrow": {
+				"type": [
+					"W"
+				]
+			},
+			"duration": {
+				"unit": "special",
+				"entry": "varies"
+			},
+			"entries": [
+				"With a wave of the hand, you cause all creatures in the area to see the world around them as if a gauzy film had been lifted away to expose the truth that lies below their perceived reality. Natural features they can see grow twisted and horrendous, structures appear distorted and ruined, and objects seem warped and alien. This alternate vision fades quickly, but the glimpse beyond the natural world lingers for the spell's duration.",
+				"{@trait Aberration||Aberrations} or worshippers of Outer Gods or Great Old Ones are bolstered by this vision of warped reality and gain a +1 status bonus to Will saving throws and attack rolls for 1 minute, while all other creatures must attempt a Will saving throw.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The creature is unaffected and temporarily immune for 1 hour."
+						],
+						"Success": [
+							"The creature is {@condition sickened|PC1} 1."
+						],
+						"Failure": [
+							"The creature is {@condition stupefied|PC1} 1 for 1 minute and {@condition frightened|PC1} 1."
+						],
+						"Critical Failure": [
+							"The creature is stupefied 1 for 1 minute and frightened 2. It can't reduce the value of its frightened condition below 1 as long as it remains stupefied by this spell."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"2": [
+						"The area increases by 5 feet."
+					]
+				}
+			}
+		},
+		{
+			"name": "Malediction",
+			"source": "LODM",
+			"remaster": true,
+			"page": 258,
+			"level": 1,
+			"traits": [
+				"aura",
+				"concentrate",
+				"manipulate",
+				"mental"
+			],
+			"traditions": [
+				"divine"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"area": {
+				"types": [
+					"Emanation"
+				],
+				"entry": "10-foot emanation"
+			},
+			"savingThrow": {
+				"type": [
+					"W"
+				]
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You incite distress in the minds of your enemies, making it more difficult for them to defend themselves. Enemies in the area must succeed at a Will save or take a \u20131 status penalty to AC as long as they're in the area. Once per round on subsequent turns, you can {@action Sustain|PC1} the spell to increase the emanation's radius by 10 feet and force enemies in the area that weren't yet affected to attempt a saving throw. Malediction can counteract {@spell benediction|LODM}."
+			]
+		},
+		{
+			"name": "Manifold Lives",
+			"source": "LODM",
+			"remaster": true,
+			"page": 287,
+			"focus": true,
+			"level": 6,
+			"traits": [
+				"uncommon",
+				"concentrate",
+				"emotion",
+				"focus",
+				"manipulate",
+				"mental",
+				"oracle"
+			],
+			"subclass": {
+				"Mystery|Oracle|APG": [
+					"Time|DA"
+				]
+			},
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"W"
+				]
+			},
+			"duration": {
+				"unit": "special",
+				"entry": "varies"
+			},
+			"entries": [
+				"You cast a creature's mind back through time, forcing them to take other paths and make other choices, experiencing countless alternate lives in an instant. The creature becomes overwhelmed with regret over paths untraveled, lives unlived, and times unrealized. The creature takes {@damage 6d6} {@trait mental} damage and must attempt a Will save. After the effect is resolved, the target is then temporarily immune for 1 day.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The creature is unaffected."
+						],
+						"Success": [
+							"The creature takes half damage and is {@condition stupefied|PC1} 2 for 1 round."
+						],
+						"Failure": [
+							"The creature takes full damage and is stupefied 2 for 1 minute. While affected, the creature must attempt another save at the start of its turn; on a failure, it's slowed 1 for that turn as it sobs uncontrollably."
+						],
+						"Critical Failure": [
+							"The creature takes double damage and for 1 minute, it's stupefied 4 and {@condition slowed|PC1} 1 as it sobs uncontrollably."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The mental damage increases by {@damage 1d6}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Message Rune",
+			"source": "LODM",
+			"remaster": true,
+			"page": 258,
+			"level": 1,
+			"traits": [
+				"concentrate",
+				"linguistic",
+				"manipulate",
+				"mental"
+			],
+			"traditions": [
+				"arcane",
+				"occult"
+			],
+			"cast": {
+				"number": 5,
+				"unit": "minute"
+			},
+			"range": {
+				"unit": "touch"
+			},
+			"targets": "1 flat unattended surface or a non-magical object of light Bulk",
+			"duration": {
+				"number": 1,
+				"unit": "day"
+			},
+			"entries": [
+				"You record a message up to 5 minutes long and inscribe a special rune on any flat unattended surface or small object within reach. The nature of the rune's appearance is up to you, but it's visible to everyone, and it must be no smaller than 2 inches in diameter. You also specify a trigger that creatures must meet to activate the rune. For the duration of the spell, creatures that meet the criteria of the trigger can touch the rune to hear the recorded message in their head as though you were speaking to them telepathically. You know when someone is listening to the message, but you don't know who's listening to it. You can {@action Dismiss|PC1} the spell."
+			],
+			"heightened": {
+				"plusX": {
+					"2": [
+						"The duration increases for every 2 ranks, becoming 1 week, 1 month, 1 year, or unlimited respectively."
+					]
+				}
+			}
+		},
+		{
+			"name": "Moonburst",
+			"source": "LODM",
+			"remaster": true,
+			"page": 258,
+			"level": 7,
+			"traits": [
+				"cold",
+				"concentrate",
+				"light",
+				"manipulate",
+				"vitality"
+			],
+			"traditions": [
+				"divine",
+				"primal"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 500
+			},
+			"area": {
+				"types": [
+					"Burst"
+				],
+				"entry": "60-foot burst"
+			},
+			"savingThrow": {
+				"type": [
+					"R"
+				]
+			},
+			"entries": [
+				"A powerful globe of chilling moonlight explodes in the area, dealing {@damage 8d10} {@trait cold} damage to all creatures in the area, plus an additional {@damage 8d10} {@trait vitality|PC1} damage to {@trait undead} creatures. Moonburst's cold damage is silver damage for the purposes of weaknesses, resistances, and the like. Each creature and object in the area must attempt a Reflex save.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The creature is unaffected."
+						],
+						"Success": [
+							"The creature takes half damage."
+						],
+						"Failure": [
+							"The creature takes full damage."
+						],
+						"Critical Failure": [
+							"The creature takes full damage and becomes {@condition blinded|PC1} permanently."
+						]
+					}
+				},
+				"If the globe overlaps with an area of magical darkness, {@i moonburst} attempts to counteract the darkness effect."
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The {@trait cold} damage increases by {@damage 1d10}, and the {@trait vitality|PC1} damage against {@trait undead} increases by {@damage 1d10}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Moonlight Ray",
+			"source": "LODM",
+			"remaster": true,
+			"page": 258,
+			"level": 3,
+			"traits": [
+				"attack",
+				"cold",
+				"concentrate",
+				"holy",
+				"light",
+				"manipulate"
+			],
+			"traditions": [
+				"divine",
+				"primal"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 120
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"AC"
+				]
+			},
+			"entries": [
+				"You unleash a holy beam of freezing moonlight. Make a ranged spell attack. The ray deals {@damage 5d6} {@trait cold} damage. If the target has the {@trait unholy|PC1} trait, you deal an extra {@damage 5d6} {@trait spirit} damage. Moonlight ray's cold damage is silver damage for the purposes of weaknesses, resistances, and the like.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The target takes double damage."
+						],
+						"Success": [
+							"The target takes full damage."
+						]
+					}
+				},
+				"If the light passes through an area of magical darkness or targets a creature affected by magical darkness, {@i moonlight ray} attempts to counteract the darkness. If you need to determine whether the light passes through an area of darkness, draw a line between yourself and the spell's target."
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The cold damage increases by {@damage 2d6}, and the spirit damage against unholy creatures increases by {@damage 2d6}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Object Memory",
+			"source": "LODM",
+			"remaster": true,
+			"page": 271,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate"
+			],
+			"domains": [
+				"vigil|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"targets": "1 weapon or tool",
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"By touching an object, you draw forth the experience of those who created and used it. If you touch a weapon, your proficiency rank with that weapon temporarily increases to trained (if it is not already trained or better). If you touch a {@item tool|PC1}, your proficiency rank with the next skill check you attempt with that tool (such as a {@skill Crafting|PC1} check with a blacksmith's hammer) within the spell's duration temporarily increases to trained (if it is not already trained or better). This spell has no benefit for activities that take longer than a minute to complete."
+			],
+			"heightened": {
+				"X": {
+					"6": [
+						"Your proficiency rank increases to expert instead of trained."
+					]
+				}
+			}
+		},
+		{
+			"name": "Overflowing Sorrow",
+			"source": "LODM",
+			"remaster": true,
+			"page": 269,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"aura",
+				"cleric",
+				"concentrate",
+				"emotion",
+				"focus",
+				"incapacitation",
+				"manipulate",
+				"mental"
+			],
+			"domains": [
+				"sorrow|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"area": {
+				"types": [
+					"Emanation"
+				],
+				"entry": "15-foot emanation"
+			},
+			"savingThrow": {
+				"type": [
+					"W"
+				]
+			},
+			"duration": {
+				"sustained": true,
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"Sadness flows out of you into nearby creatures, blotting out any other thoughts they had. The first time a creature begins its turn in the area or enters the area, it must attempt a Will save. If it later leaves and reenters the area, it uses the same effect as before.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The creature is unaffected."
+						],
+						"Success": [
+							"The creature takes a \u20131 status penalty to skill checks and Perception checks as long as it remains in the area."
+						],
+						"Failure": [
+							"While the creature is in the area, any emotion effects of lower counteract rank than overflowing sorrow are suppressed, and whenever the creature attempts to use an emotion action or cast an emotion spell, it must succeed at a DC 11 flat check or the action or spell is disrupted."
+						],
+						"Critical Failure": [
+							"As failure, but the creature can't use emotion actions or spells."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"2": [
+						"When you {@action Cast a Spell||Cast the Spell}, you can choose to increase the area by 5 feet."
+					]
+				}
+			}
+		},
+		{
+			"name": "Pact Broker",
+			"source": "LODM",
+			"remaster": true,
+			"page": 298,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"auditory",
+				"cantrip",
+				"concentrate",
+				"hex",
+				"linguistic",
+				"mental",
+				"witch"
+			],
+			"subclass": {
+				"Patron|Witch|PC1": [
+					"The Unseen Broker|LODM"
+				]
+			},
+			"cast": {
+				"number": 1,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"W"
+				]
+			},
+			"duration": {
+				"sustained": true,
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You offer to broker a pact of peace. If the target accepts and doesn't take hostile actions against you and your allies during the hex's duration, you take a \u20131 status penalty to {@skill Deception|PC1} checks to {@action Lie|PC1} to them. If they refuse and take a hostile action against you or an ally during the hex's duration, they must first attempt a Will save. If they accepted the offer and then take a hostile action against you or an ally during the hex's duration, they must first attempt a Will save and treat the result as one category worse. Regardless of the outcome, the target is then temporarily immune for 1 minute.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Success": [
+							"The target is unaffected."
+						],
+						"Failure": [
+							"The target takes {@damage 2d4} {@trait mental} damage and a \u20131 status penalty to attack and damage rolls against you and your allies for the hex's duration."
+						],
+						"Critical Failure": [
+							"As failure, but the penalty is \u20132."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The damage increases by {@damage 1d4}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Parch",
+			"source": "LODM",
+			"remaster": true,
+			"page": 265,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"air",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate"
+			],
+			"domains": [
+				"dust|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 60
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"F"
+				]
+			},
+			"duration": {
+				"unit": "special",
+				"entry": "varies"
+			},
+			"entries": [
+				"Dry winds dehydrate a creature. The target must attempt a Fortitude save; if used on a creature that has the {@trait water} trait or a creature made primarily of liquid (such as many oozes), the creature uses the outcome for one degree of success worse than the result. Creatures whose bodies contain no significant moisture (such as earth elementals) are immune to parch. If a creature affected by {@i parch} drinks a liquid, such as a swig of water or a potion, the spell ends. Affected creatures that have the water trait or are made primarily of liquid, as well as affected creatures that can't drink, can end the effect as a two-action activity, which has the {@trait concentrate} trait.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The target is unaffected."
+						],
+						"Success": [
+							"The target takes a \u20131 status penalty to its checks and DCs for 1 round."
+						],
+						"Failure": [
+							"The target takes a \u20131 status penalty to its checks and DCs for 1 minute."
+						],
+						"Critical Failure": [
+							"The target takes a \u20132 status penalty to its checks and DCs for 1 minute and is {@condition dazzled|PC1} as long as it has this penalty."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"X": {
+					"4": [
+						"You can target up to 4 creatures."
+					]
+				}
+			}
+		},
+		{
+			"name": "Penumbral Disguise",
+			"source": "LODM",
+			"remaster": true,
+			"page": 258,
+			"level": 2,
+			"traits": [
+				"concentrate",
+				"darkness",
+				"manipulate",
+				"shadow"
+			],
+			"traditions": [
+				"arcane",
+				"occult"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "touch"
+			},
+			"targets": "1 willing creature",
+			"duration": {
+				"number": 10,
+				"unit": "minute"
+			},
+			"entries": [
+				"You wrap the target in shadows, granting it a +1 status bonus to {@skill Stealth|PC1} checks to {@action Hide|PC1} while in dim light or darkness. In addition, the shadows mask the target's features. While the target is in dim light or darkness, other creatures must succeed at a {@action Seek|PC1} action against the spell's DC to discern details about its appearance. For example, without using Seek, other creatures can determine the target's general shape (such as {@trait humanoid}), but they must Seek to determine the target's precise appearance. Creatures with darkvision can still see the target and its features normally. The target's normal appearance is revealed in bright light."
+			],
+			"heightened": {
+				"X": {
+					"4": [
+						"The status bonus is +2. Creatures with darkvision can no longer discern details about the target while the target is in dim light or darkness without Seeking, though creatures with greater darkvision can still determine these details."
+					],
+					"6": [
+						"As 4th rank, except the status bonus is +3, and creatures without darkvision can't determine even general details about the target while the target is in dim light or darkness unless they successfully Seek the target; these creatures see a vague shadow instead. Even on a successful Seek, they only determine general features, though they can see details on a critical success."
+					],
+					"8": [
+						"As 6th rank, except the status bonus is +4, and even creatures with greater darkvision must Seek to discern details about the target while the target is in dim light or darkness."
+					]
+				}
+			}
+		},
+		{
+			"name": "Penumbral Shroud",
+			"source": "LODM",
+			"remaster": true,
+			"page": 259,
+			"level": 1,
+			"traits": [
+				"concentrate",
+				"darkness",
+				"manipulate",
+				"shadow"
+			],
+			"traditions": [
+				"arcane",
+				"occult"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"R"
+				]
+			},
+			"duration": {
+				"number": 10,
+				"unit": "minute"
+			},
+			"entries": [
+				"You envelop the target in a shroud of shadow. The target perceives light as one step lower than it actually is (bright light becomes dim light, for example), affecting their ability to sense creatures and objects accordingly. The shroud also provides the target a +1 status bonus to saving throws against {@trait light} effects. This effect is helpful to creatures sensitive to light, and a creature can willingly choose to be subject to the failure effect of the spell.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The target is unaffected."
+						],
+						"Success": [
+							"The effect lasts for 1 round."
+						],
+						"Failure": [
+							"The effect lasts its normal duration."
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "Practice Makes Perfect",
+			"source": "LODM",
+			"remaster": true,
+			"page": 271,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"focus",
+				"manipulate"
+			],
+			"domains": [
+				"toil|RoE"
+			],
+			"cast": {
+				"number": 1,
+				"unit": "reaction"
+			},
+			"trigger": "You or an ally within range fails a skill check for a skill in which you or they are trained.",
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "the triggering creature",
+			"entries": [
+				"The target gains a +2 status bonus to the triggering check, or a +3 bonus if the target has master or better proficiency in the skill. This bonus can change the outcome of the target's skill check."
+			]
+		},
+		{
+			"name": "Purging Toxins",
+			"source": "LODM",
+			"remaster": true,
+			"page": 287,
+			"focus": true,
+			"level": 3,
+			"traits": [
+				"uncommon",
+				"concentrate",
+				"focus",
+				"manipulate",
+				"oracle",
+				"poison"
+			],
+			"subclass": {
+				"Mystery|Oracle|APG": [
+					"Blight|LODM"
+				]
+			},
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 willing creature",
+			"entries": [
+				"In the right dose, a scourge can become a cure. Deal {@trait poison} damage equal to the spell's level to the target, then attempt a counteract check against one disease or poison afflicting the target. The target is then temporarily immune for 24 hours. If the target is immune to poison, this spell has no effect."
+			],
+			"heightened": {
+				"X": {
+					"5": [
+						"You can attempt counteract checks against any number of poisons or diseases afflicting the target."
+					]
+				}
+			}
+		},
+		{
+			"name": "Radiant Field",
+			"source": "LODM",
+			"remaster": true,
+			"page": 259,
+			"level": 2,
+			"traits": [
+				"concentrate",
+				"light",
+				"manipulate"
+			],
+			"traditions": [
+				"arcane",
+				"divine",
+				"occult",
+				"primal"
+			],
+			"cast": {
+				"number": 3,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 120
+			},
+			"area": {
+				"types": [
+					"Burst"
+				],
+				"entry": "20-foot burst"
+			},
+			"savingThrow": {
+				"type": [
+					"F"
+				]
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You create an area of bright light. Creatures with {@ability light blindness} that are {@condition blinded|PC1} by radiant field and remain in the area must attempt a Fortitude save at the start of their turns. On a failure, a creature remains blinded for 1 round; this is an {@trait incapacitation} effect. This spell also suppresses magical darkness of your radiant field spell's rank or lower."
+			],
+			"heightened": {
+				"X": {
+					"4": [
+						"Creatures seen through the area are {@condition concealed|PC1} to creatures outside the area. Creatures with light blindness can continue to be blinded by the field as long as the field is visible, even when outside of the field."
+					]
+				}
+			}
+		},
+		{
+			"name": "Redact",
+			"source": "LODM",
+			"remaster": true,
+			"page": 266,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate"
+			],
+			"domains": [
+				"glyph|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "unattended written materials of up to 1 Bulk",
+			"duration": {
+				"number": 1,
+				"unit": "day"
+			},
+			"entries": [
+				"You strike mention of a specific name from one or more documents. When you {@action Cast a Spell||Cast the Spell}, give one proper name, be it a creature, location, or object. Any mention of that name within the document becomes blurred, smudged, or otherwise completely illegible. Epithets and unambiguous references to the name are redacted as well; for instance, redacting the name of the goddess {@deity Sarenrae|PC1} from a book would also remove references to her title \"the Dawnflower.\" Attempts to use this reference material to Recall Knowledge about the given proper name automatically fail."
+			],
+			"heightened": {
+				"X": {
+					"3": [
+						"Instead of striking out a given name, you can replace it with a different name you choose. Epithets and references are substituted with similar ones relating to the replacement name. Anyone reading the text can attempt a Perception or Society check against your spell DC to notice the altered text, though that doesn't tell them what the original said."
+					],
+					"4": [
+						"At your choice, the duration is unlimited."
+					]
+				}
+			}
+		},
+		{
+			"name": "Reflective Scales",
+			"source": "LODM",
+			"remaster": true,
+			"page": 259,
+			"level": 4,
+			"traits": [
+				"concentrate",
+				"manipulate"
+			],
+			"traditions": [
+				"arcane",
+				"primal"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You grow a set of colored, glowing scales or scaled armor that stores energy before releasing it in a final burst. When you cast this spell, choose {@trait acid}, {@trait cold}, {@trait fire}, {@trait electricity}, or {@trait poison} damage. You gain resistance 5 against that type of damage. The scales' color depends on the damage type you chose, such as red or orange for fire damage.",
+				"The scales store up energy as they protect you. Keep track of how much damage the scales have prevented. As a 2-action activity that has the {@trait concentrate} and {@trait manipulate} traits, you can explode your scales outward in a 20-foot emanation, dealing {@damage 1d6} damage of the chosen type to all creatures in the area for every 10 damage the scales have prevented, to a maximum of {@damage 10d6} damage (after preventing 100 damage). Each creature in the area must attempt a basic Reflex save. Once you do so, the spell ends."
+			],
+			"heightened": {
+				"plusX": {
+					"2": [
+						"The resistance increases by 5, and the maximum damage from the scale explosion increases by {@damage 5d6}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Remember the Lost",
+			"source": "LODM",
+			"remaster": true,
+			"page": 271,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate",
+				"mental"
+			],
+			"domains": [
+				"vigil|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"area": {
+				"types": [
+					"Emanation"
+				],
+				"entry": "30-foot emanation"
+			},
+			"entries": [
+				"You call upon the lost and forgotten, assailing your foes' minds with the memories of those who died with a grievance toward them. Enemies in the area take {@damage 6d6} {@trait mental} damage (basic Will save) and are {@condition frightened|PC1} 1 on a critical failure. If you know the names of anyone murdered or grievously wronged by an enemy in the area, you can chant those victims' names when you {@action Cast a Spell||Cast the Spell} to improve the clarity of the visions, increasing the damage to the corresponding enemy from {@damage 6d6} to {@damage 6d10}; you can do so for multiple enemies if you know specific victims of each enemy. The visions are personal to each foe in the area, and you can't use this spell to discern a murderer by guessing a name. A creature that truly knows no one who died with any sort of grievance to that creature is immune to this effect."
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The damage increases by {@damage 2d6} (or {@damage 2d10} to an enemy when you name a specific victim)."
+					]
+				}
+			}
+		},
+		{
+			"name": "Repel Metal",
+			"source": "LODM",
+			"remaster": true,
+			"page": 267,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate",
+				"metal"
+			],
+			"domains": [
+				"metal|RoE"
+			],
+			"cast": {
+				"number": 1,
+				"unit": "reaction"
+			},
+			"trigger": "A Strike with a metallic weapon or projectile would hit you or an ally within range.",
+			"range": {
+				"unit": "feet",
+				"number": 60
+			},
+			"targets": "the creature targeted by the triggering Strike",
+			"entries": [
+				"You call forth a repelling field. The target gains a +2 circumstance bonus to AC against the triggering attack. If the attack then misses, you direct the {@action Strike|PC1} back at the attacker, who compares the attack roll to their own AC. The target then becomes immune to this spell for 10 minutes."
+			]
+		},
+		{
+			"name": "Roar of the Dragon",
+			"source": "LODM",
+			"remaster": true,
+			"page": 265,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"auditory",
+				"cleric",
+				"concentrate",
+				"emotion",
+				"focus",
+				"manipulate",
+				"mental"
+			],
+			"domains": [
+				"dragon|LODM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"area": {
+				"types": [
+					"Emanation"
+				],
+				"entry": "30-foot emanation"
+			},
+			"savingThrow": {
+				"type": [
+					"W"
+				]
+			},
+			"duration": {
+				"unit": "special",
+				"entry": "varies"
+			},
+			"entries": [
+				"You channel the might of dragons into your voice, letting out a roar that engenders respect in dragonkind but that instills fear in most other creatures. The impressive roar grants you a +2 circumstance bonus to {@skill Diplomacy|PC1} checks for 10 minutes against dragons that were in the area at the time of casting. {@i Roar of the dragon} affects non-dragon creatures with deep ties to dragonkind (such as a {@class barbarian} with the draconic instinct, a sorcerer with the draconic bloodline, or a member of a culture that reveres dragons) as if they had the {@trait dragon} trait. The GM decides if a creature is aligned enough with dragonkind to be affected in this way. All enemies within the area other than dragons must attempt a Will save; to these enemies, {@i roar of the dragon} is a {@trait fear} effect.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The creature is unaffected."
+						],
+						"Success": [
+							"The creature is {@condition frightened|PC1} 1."
+						],
+						"Failure": [
+							"The creature is frightened 2."
+						],
+						"Critical Failure": [
+							"The creature is frightened 3 and {@condition fleeing|PC1} for 1 round."
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "Serrate",
+			"source": "LODM",
+			"remaster": true,
+			"page": 267,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"focus",
+				"manipulate",
+				"metal"
+			],
+			"domains": [
+				"metal|RoE"
+			],
+			"cast": {
+				"number": 1,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "touch"
+			},
+			"targets": "1 metal weapon",
+			"entries": [
+				"With a pinch, the metal of a weapon twists, adding numerous jagged blades along its surface. Strikes with the target weapon deal an additional {@damage 1d4} slashing damage until the start of your next turn."
+			],
+			"heightened": {
+				"plusX": {
+					"2": [
+						"The extra damage increases by {@damage 1d4}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Share Burden",
+			"source": "LODM",
+			"remaster": true,
+			"page": 268,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"focus",
+				"manipulate",
+				"mental"
+			],
+			"domains": [
+				"repose|LOGM"
+			],
+			"cast": {
+				"number": 1,
+				"unit": "reaction"
+			},
+			"trigger": "An ally within range is about to attempt a saving throw against a harmful emotion effect, and you would not otherwise have to save against the effect.",
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "you and the triggering ally",
+			"entries": [
+				"You shoulder some of your ally's pain. Both you and your ally use the outcome one degree of success better than the result of your ally's saving throw, even if the triggering effect usually affects only one target."
+			]
+		},
+		{
+			"name": "Share Lore",
+			"source": "LODM",
+			"remaster": true,
+			"page": 259,
+			"level": 1,
+			"traits": [
+				"concentrate",
+				"manipulate",
+				"mental"
+			],
+			"traditions": [
+				"arcane",
+				"occult"
+			],
+			"subclass": {
+				"Patron|Witch|PC1": [
+					"Choir Politic|LODM"
+				]
+			},
+			"cast": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"range": {
+				"unit": "touch"
+			},
+			"targets": "up to 3 creatures",
+			"duration": {
+				"number": 10,
+				"unit": "minute"
+			},
+			"entries": [
+				"You share your knowledge with the touched creatures. Choose one {@skill Lore|PC1} skill in which you're trained. The targets become trained in that Lore skill for the duration of the spell."
+			],
+			"heightened": {
+				"X": {
+					"3": [
+						"The duration of the spell is 1 hour, and you can target up to five creatures."
+					],
+					"5": [
+						"The duration of the spell is 8 hours, you can target up to five creatures, and you can share up to two Lore skills in which you're trained."
+					]
+				}
+			}
+		},
+		{
+			"name": "Share Vision",
+			"source": "LODM",
+			"remaster": true,
+			"page": 297,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cantrip",
+				"concentrate",
+				"hex",
+				"witch"
+			],
+			"subclass": {
+				"Patron|Witch|PC1": [
+					"Choir Politic|LODM"
+				]
+			},
+			"cast": {
+				"number": 1,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 willing creature",
+			"duration": {
+				"number": 10,
+				"unit": "minute"
+			},
+			"entries": [
+				"Your patron temporarily links your vision with that of another, causing both of you to be able to see through each other's eyes. For the duration of the hex, the two of you share any vision-based senses (such as darkvision or low-light vision) and gain a +2 status bonus to Perception checks, but if either of you are {@condition blinded|PC1} or {@condition dazzled|PC1}, you both are.",
+				"If you cast {@i share vision} while a previous casting of this hex is still in effect, the previous effect ends."
+			]
+		},
+		{
+			"name": "Shattering Gem",
+			"source": "LODM",
+			"remaster": true,
+			"page": 259,
+			"level": 1,
+			"traits": [
+				"concentrate",
+				"earth",
+				"manipulate"
+			],
+			"traditions": [
+				"arcane",
+				"primal"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "touch"
+			},
+			"targets": "1 creature",
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"A large gem floats around the target in an erratic pattern. The gem has 5 Hit Points. Each time a creature Strikes the target, the target attempts a DC 11 flat check. On a success, the gem blocks the attack, so the attack first damages the gem and then applies any remaining damage to the target. If the gem is reduced to 0 Hit Points, it shatters, immediately dealing {@damage 1d8} slashing damage (basic Reflex save) to the creature that destroyed it, as long as that creature is within 10 feet of the target."
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The gem has 5 additional Hit Points, and the damage dealt by its detonation increases by {@damage 1d8}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Shifting Sand",
+			"source": "LODM",
+			"remaster": true,
+			"page": 259,
+			"level": 3,
+			"traits": [
+				"concentrate",
+				"earth",
+				"manipulate"
+			],
+			"traditions": [
+				"arcane",
+				"primal"
+			],
+			"cast": {
+				"number": 3,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"area": {
+				"types": [
+					"Burst"
+				],
+				"entry": "a horizontal earthen or sandy surface within a 20-foot burst"
+			},
+			"savingThrow": {
+				"type": [
+					"R"
+				]
+			},
+			"duration": {
+				"sustained": true,
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You cause the surface to heave. The area becomes difficult terrain, and any tracks in the area are destroyed by the churning ground. Creatures standing in the area take a \u20131 status penalty to {@skill Acrobatics|PC1} checks to {@action Balance|PC1} and {@action Tumble Through|PC1} and {@skill Athletics|PC1} checks to {@action High Jump|PC1} and {@action Long Jump|PC1}. The first time each round you {@action Sustain|PC1} the Spell, you can move the churning area up to 20 feet in any direction. Creatures immobilized by the spell are carried along with the shifting sand in the same direction, if possible. Creatures that enter or begin their turn standing in the shifting sand must attempt a Reflex save.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The creature is unaffected and ignores the area's difficult terrain and penalty to skill checks until the end of its turn."
+						],
+						"Success": [
+							"The creature ignores the area's penalty to skill checks until the end of its turn."
+						],
+						"Failure": [
+							"The creature is affected normally by the spell this turn."
+						],
+						"Critical Failure": [
+							"The creature becomes {@condition immobilized|PC1} within the spell's area until it {@action Escape|PC1|Escapes}. If the creature was already immobilized by shifting sand, it also falls {@condition prone|PC1}."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"X": {
+					"5": [
+						"The status penalty increases to \u20132, and the spell's range increases to 60 feet."
+					],
+					"7": [
+						"The status penalty increases to \u20133, the spell's range increases to 60 feet, and the spell's area increases to a 30-foot burst."
+					],
+					"9": [
+						"The status penalty increases to \u20134, the spell's range increases to 60 feet, and the spell's area increases to a 40-foot burst"
+					]
+				}
+			}
+		},
+		{
+			"name": "Shockwave",
+			"source": "LODM",
+			"remaster": true,
+			"page": 260,
+			"level": 1,
+			"traits": [
+				"concentrate",
+				"earth",
+				"manipulate"
+			],
+			"traditions": [
+				"arcane",
+				"primal"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"area": {
+				"types": [
+					"Cone"
+				],
+				"entry": "15-foot cone"
+			},
+			"savingThrow": {
+				"type": [
+					"R"
+				]
+			},
+			"entries": [
+				"You create a wave of energy that ripples through the earth. Terrestrial creatures in the affected area must attempt a Reflex save to avoid stumbling as the shockwave shakes the ground.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The creature is unaffected."
+						],
+						"Success": [
+							"The creature is {@condition off-guard|PC1} until the start of its next turn."
+						],
+						"Failure": [
+							"The creature falls {@condition prone|PC1}."
+						],
+						"Critical Failure": [
+							"As failure, plus the creature takes {@damage 1d6} bludgeoning damage."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The area increases by 5 feet (to a 20-foot cone at 2nd rank, and so on)."
+					]
+				}
+			}
+		},
+		{
+			"name": "Show the Path",
+			"source": "LODM",
+			"remaster": true,
+			"page": 267,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"fortune",
+				"manipulate"
+			],
+			"domains": [
+				"naga|AoE5"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 willing creature",
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You grant the target insight on things to come, guiding them toward a fate they find most fitting and encouraging them to continue this journey. The creature rolls a d20 at the start of each of its turns. The creature can use the result of the roll instead of rolling for any check before the start of their next turn. If the creature does substitute the roll in this way, they gain a +1 status bonus to whatever check they substitute on the following turn. Repeated substitutions increase the status bonus by 1, up to a total of +2. If the creature begins their turn without having substituted a roll in the previous round, the spell ends."
+			],
+			"heightened": {
+				"X": {
+					"7": [
+						"The status bonus can increase up to a total of +3."
+					],
+					"10": [
+						"The status bonus can increase up to a total of +4."
+					]
+				}
+			}
+		},
+		{
+			"name": "Show The Way",
+			"source": "LODM",
+			"remaster": true,
+			"page": 260,
+			"level": 3,
+			"traits": [
+				"concentrate",
+				"detection",
+				"manipulate"
+			],
+			"traditions": [
+				"divine",
+				"primal"
+			],
+			"cast": {
+				"number": 10,
+				"unit": "minute"
+			},
+			"area": {
+				"types": [
+					"Emanation"
+				],
+				"entry": "20-foot emanation"
+			},
+			"duration": {
+				"number": 8,
+				"unit": "hour"
+			},
+			"entries": [
+				"You and allies in the area gain preternatural knowledge of the path ahead, allowing you to intuit the best way forward and avoid potential obstacles, such as difficult or confusing terrain. For the purpose of long-distance overland travel during exploration mode, traveling through difficult terrain reduces you to only three-quarters your travel Speed instead of half, and traveling through greater difficult terrain reduces your travel Speed to only half your travel Speed instead of one-third. Show the way doesn't prevent you from falling into traps or encountering other artificial obstacles and hazards."
+			],
+			"heightened": {
+				"X": {
+					"6": [
+						"For the purpose of long-distance overland travel during exploration mode, traveling through difficult terrain doesn't reduce your travel Speed at all, and traveling through greater difficult terrain reduces your travel Speed to only three-quarters of its normal value instead of one-third."
+					]
+				}
+			}
+		},
+		{
+			"name": "Slough Skin",
+			"source": "LODM",
+			"remaster": true,
+			"page": 260,
+			"level": 2,
+			"traits": [
+				"concentrate",
+				"manipulate"
+			],
+			"traditions": [
+				"arcane",
+				"primal"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"duration": {
+				"number": 1,
+				"unit": "hour"
+			},
+			"entries": [
+				"You continually and harmlessly slough off the top layer of your skin while new skin regenerates immediately, quickly moving damaging substances away from your body. The flat check to remove {@condition persistent damage|PC1} from effects that coat your skin (such as most persistent acid damage) is reduced to 5, and you gain a +2 status bonus to your initial save against contact {@trait poison} (but not to further saves since, by that point, the toxin has already entered your system). If you're affected by an effect other than persistent damage that depends on continuous contact with your skin, and if that effect allows a saving throw, you receive a new saving throw against that effect at the end of each turn when you attempt your flat checks against persistent damage, and you also receive a +2 status bonus to those saving throws.",
+				"While affected by this spell, your continually shedding skin makes you much easier to Track. Anyone {@action Track|PC1|Tracking} you gains a +2 circumstance bonus to do so, and you can't {@action Cover Tracks|PC1|Hide Your Tracks}."
+			]
+		},
+		{
+			"name": "Spirit Object",
+			"source": "LODM",
+			"remaster": true,
+			"page": 299,
+			"level": 1,
+			"traits": [
+				"rare",
+				"cantrip",
+				"hex",
+				"manipulate",
+				"witch"
+			],
+			"subclass": {
+				"Patron|Witch|PC1": [
+					"Baba Yaga|LODM"
+				]
+			},
+			"cast": {
+				"number": 1,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 unattended object up to 1 Bulk",
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"Using a sliver of Baba Yaga's power, you briefly bring a nearby object to life. The object gains a means of locomotion if it does not already have one, such as sprouting chicken legs, and {@action Stride|PC1|Strides} up to 25 feet to a space you decide within range. Once per round, you can {@action Sustain|PC1} the spell to command the object further, either prompting it to move again or to {@action Strike|PC1}. If prompted to move, the object Strides up to 25 feet again to a space within 30 feet of you. If prompted to Strike, the object attacks one creature of your choice adjacent to its space. Make a melee spell attack roll against the creature. On a success, the creature takes {@damage 2d4} damage. The damage is either bludgeoning, piercing, or slashing damage, as appropriate for the object. The object doesn't do anything if it doesn't receive further commands from you. If you cast {@i spirit object} again, any previously affected object reverts back to normal. You can {@action Dismiss|PC1} the spell."
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"Increase the maximum Bulk of the target by 1 and the damage by {@damage 2d4}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Stasis",
+			"source": "LODM",
+			"remaster": true,
+			"page": 270,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"incapacitation",
+				"manipulate"
+			],
+			"domains": [
+				"time|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature or up to 1 Bulk of objects",
+			"savingThrow": {
+				"type": [
+					"W"
+				]
+			},
+			"duration": {
+				"unit": "special",
+				"entry": "varies"
+			},
+			"entries": [
+				"The flow of time congeals around an object or creature, holding it in place. The target must attempt a Will save (an unattended object automatically critically fails its save).",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The target is unaffected."
+						],
+						"Success": [
+							"The target is {@condition stunned|PC1} 1 as time thickens around it."
+						],
+						"Failure": [
+							"Time ceases to pass for the target for 1 round. It is invulnerable to all damage, it can't be targeted or affected by anything, and no rounds elapse for any timed durations, conditions, afflictions, and other effects it has. While in stasis, the target can't be moved, and it remains fixed in place, defying gravity if need be."
+						],
+						"Critical Failure": [
+							"As failure, but the target is held in stasis for 3 rounds. At the end of each of its turns, it can attempt a Will save to reduce the remaining duration by 1 round or end it entirely on a critical success."
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "Swarm Form",
+			"source": "LODM",
+			"remaster": true,
+			"page": 270,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate",
+				"polymorph"
+			],
+			"domains": [
+				"swarm|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"duration": {
+				"number": 5,
+				"unit": "minute"
+			},
+			"entries": [
+				"You discorporate into a swarm of Tiny creatures. While in swarm form, you are the same size, you have the {@trait swarm|B1} trait and you gain resistance 5 to slashing and piercing damage and weakness 5 to area and {@trait splash} damage. You can fit into spaces only a few inches wide, moving your constituent creatures through the gap, and you can share a space with another creature. You don't gain the {@ability swarm mind} ability, so you are still affected normally by mental effects. As a swarm, you can't speak, {@action Cast a Spell||cast spells}, use {@trait manipulate} actions requiring your hands, {@action Activate an Item||activate your magic items}, or make any of your Strikes with your normal body. While in swarm form, you can crawl all over any creature that shares your space as a single action. That creature must attempt a Fortitude save against your spell DC or become {@condition sickened|PC1} 1 (sickened 2 on a critical failure). You can {@action Dismiss|PC1} the Spell."
+			],
+			"heightened": {
+				"plusX": {
+					"2": [
+						"Your resistances and weaknesses each increase by 5."
+					]
+				}
+			}
+		},
+		{
+			"name": "Swarmsense",
+			"source": "LODM",
+			"remaster": true,
+			"page": 270,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate"
+			],
+			"domains": [
+				"swarm|LOGM"
+			],
+			"cast": {
+				"number": 3,
+				"unit": "action"
+			},
+			"duration": {
+				"sustained": true,
+				"unit": "unlimited"
+			},
+			"entries": [
+				"You extend your senses through a multitude of crawling and flying creatures. You create a crawling swarm in your square. You can hear through the swarm as if using your normal auditory senses. When you {@action Cast a Spell||Cast this Spell} and the first time you {@action Sustain|PC1} it each round, you can move the swarm 10 feet along the ground in any direction. The swarm has AC 15 and a +0 bonus to its saves. Any damage dealt to the swarm destroys it and ends the spell."
+			],
+			"heightened": {
+				"X": {
+					"3": [
+						"The swarm has a climb Speed of 10 feet."
+					],
+					"5": [
+						"The swarm has a fly Speed of 10 feet. You can see through the swarm using your visual senses."
+					],
+					"7": [
+						"The swarm gains a 10-foot status bonus to its Speeds."
+					]
+				}
+			}
+		},
+		{
+			"name": "Swear Oath",
+			"source": "LODM",
+			"remaster": true,
+			"page": 265,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus"
+			],
+			"domains": [
+				"duty|LOGM"
+			],
+			"cast": {
+				"unit": "varies",
+				"entry": "{@as 1} or {@as 2}"
+			},
+			"duration": {
+				"number": 1,
+				"unit": "turn",
+				"entry": "until the end of your next turn"
+			},
+			"entries": [
+				"You loudly and firmly state a course of action that you swear to fulfill. When you {@action Cast a Spell||Cast this Spell}, {@action Ready|PC1} a single action or free action you can use. If the action is in line with your personal edicts or the edicts presented by your religion, you can Cast this Spell as a single action. If the trigger you designate occurs and you can use the chosen action as a reaction, you gain a +1 status bonus to any attack roll or skill check required. If the trigger you designate doesn't occur, you can {@action Sustain|PC1} the spell on your next turn to regain the Focus Point spent for this spell."
+			],
+			"heightened": {
+				"X": {
+					"5": [
+						"The status bonus is +2."
+					],
+					"9": [
+						"The status bonus is +3."
+					]
+				}
+			}
+		},
+		{
+			"name": "Temporal Distortion",
+			"source": "LODM",
+			"remaster": true,
+			"page": 287,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"concentrate",
+				"focus",
+				"oracle"
+			],
+			"subclass": {
+				"Mystery|Oracle|APG": [
+					"Time|DA"
+				]
+			},
+			"cast": {
+				"number": 1,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"W"
+				]
+			},
+			"entries": [
+				"You share some of your own temporal distortions with a foe, altering their mind and body unpredictably as they're thrown backward or forward in time. Roll {@dice 1d4}. On a 1, the foe becomes {@condition clumsy|PC1}; on a 2, it becomes {@condition enfeebled|PC1}; on a 3, it becomes {@condition stupefied|PC1}; and on a 4, you choose which condition applies.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The target is unaffected."
+						],
+						"Success": [
+							"The target is either clumsy 1, enfeebled 1, or stupefied 1 for 1 round, depending on the result of the d4."
+						],
+						"Failure": [
+							"The target is either clumsy 1, enfeebled 1, or stupefied 1 for 4 rounds, depending on the result of the d4."
+						],
+						"Critical Failure": [
+							"As failure, but the time warp is stronger, increasing the condition's effects but making it run its course faster. The condition's value is 3, and the condition lasts for 2 rounds."
+						]
+					}
+				}
+			]
+		},
+		{
+			"name": "Temporary Tool",
+			"source": "LODM",
+			"remaster": true,
+			"page": 260,
+			"level": 1,
+			"traits": [
+				"concentrate",
+				"manipulate"
+			],
+			"traditions": [
+				"arcane"
+			],
+			"cast": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute",
+				"entry": "1 minute or until used"
+			},
+			"entries": [
+				"You conjure a temporary simple {@item tool|PC1}, such as a shovel or {@item Rope (50 feet)|PC1|rope} into your hands. It lasts until it's used for a single activity or for 1 minute, whichever comes first, after which it disappears. The tool is obviously temporarily conjured and thus can't be sold or passed off as a genuine item."
+			]
+		},
+		{
+			"name": "Tether",
+			"source": "LODM",
+			"remaster": true,
+			"page": 260,
+			"level": 1,
+			"traits": [
+				"concentrate",
+				"manipulate"
+			],
+			"traditions": [
+				"arcane",
+				"primal"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"R"
+				]
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You use magical chains, vines, or other tethers to bind your target to you. The creature can still try to {@action Escape|PC1}, and it or others can break the tethers by attacking them (the tethers have AC 15 and 10 Hit Points). You must stay within 30 feet of the target while it's tethered; moving more than 30 feet away from your target ends the spell. The target must attempt a Reflex save. You can {@action Dismiss|PC1} the spell.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The target is unaffected."
+						],
+						"Success": [
+							"The target takes a \u20135-foot circumstance penalty to its Speed as long as it's within 30 feet of you."
+						],
+						"Failure": [
+							"The target takes a \u201310-foot circumstance penalty to its Speed and can't move more than 30 feet away from you until it Escapes or the spell ends."
+						],
+						"Critical Failure": [
+							"The target is {@condition immobilized|PC1} until it Escapes or the spell ends."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The tethers' AC increases by 3, and their Hit Points increase by 10."
+					]
+				}
+			}
+		},
+		{
+			"name": "Time Beacon",
+			"source": "LODM",
+			"remaster": true,
+			"page": 260,
+			"level": 7,
+			"traits": [
+				"manipulate"
+			],
+			"traditions": [
+				"arcane",
+				"occult"
+			],
+			"cast": {
+				"number": 1,
+				"unit": "action"
+			},
+			"duration": {
+				"number": 1,
+				"unit": "turn",
+				"entry": "until the end of your turn"
+			},
+			"entries": [
+				"You create a beacon in time to return to it if things go wrong. You can cast {@i time beacon} only on your turn. Keep careful track of everything that happens this turn after you cast time beacon. At the end of your turn, you can choose to rewind time back to just after you cast {@i time beacon}, removing all effects of your turn since then. Curses, traps, and other harmful effects that happen during your turn might prevent you from returning to the beacon if they're powerful enough. If you were affected by any harmful effects during your turn after casting {@i time beacon}, in order to return to your beacon, {@i time beacon} attempts a counteract check against each such effect. If it fails at any of these checks, you can't return. After returning to the {@i time beacon}, the spell ends."
+			]
+		},
+		{
+			"name": "Time Skip",
+			"source": "LODM",
+			"remaster": true,
+			"page": 287,
+			"focus": true,
+			"level": 3,
+			"traits": [
+				"uncommon",
+				"concentrate",
+				"focus",
+				"oracle"
+			],
+			"subclass": {
+				"Mystery|Oracle|APG": [
+					"Time|DA"
+				]
+			},
+			"cast": {
+				"number": 1,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 willing creature other than yourself",
+			"entries": [
+				"You manipulate time around your ally, pushing them forward a few moments in time. The target is {@condition quickened|PC1} on its next turn and can use the action only to {@action Step|PC1}, {@action Stride|PC1}, or {@action Strike|PC1}."
+			],
+			"heightened": {
+				"X": {
+					"6": [
+						"You can affect up to four willing creatures other than yourself within range."
+					]
+				}
+			}
+		},
+		{
+			"name": "Tireless Worker",
+			"source": "LODM",
+			"remaster": true,
+			"page": 271,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"healing",
+				"manipulate"
+			],
+			"domains": [
+				"toil|RoE"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature",
+			"duration": {
+				"sustained": true,
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You suppress your choice of one of the following conditions that's affecting the target: {@condition clumsy|PC1}, {@condition encumbered|PC1}, {@condition enfeebled|PC1}, or {@condition fatigued|PC1}. The duration of the condition doesn't elapse while it is suppressed, so if you don't remove the effect that caused the condition, the condition returns after the spell's duration expires."
+			]
+		},
+		{
+			"name": "Trade Death for Life",
+			"source": "LODM",
+			"remaster": true,
+			"page": 297,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cantrip",
+				"healing",
+				"hex",
+				"manipulate",
+				"witch"
+			],
+			"subclass": {
+				"Patron|Witch|PC1": [
+					"Paradox of Opposites|LODM"
+				]
+			},
+			"cast": {
+				"number": 1,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"F"
+				]
+			},
+			"duration": {
+				"sustained": true,
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"Your patron steals life from one of your enemies to grant it to another. The target takes {@damage 1d4} {@trait void|PC1} damage (basic Fortitude save). If the target takes damage, a willing creature within the hex's range gains {@ability fast healing} 1 for as long as you {@action Sustain|PC1} the hex. The target takes damage only once from this spell, whether or not you Sustain it."
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The damage increases by {@damage 1d4} and the fast healing increases by 1."
+					]
+				}
+			}
+		},
+		{
+			"name": "Ulcerous Canker",
+			"source": "LODM",
+			"remaster": true,
+			"page": 287,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"concentrate",
+				"focus",
+				"manipulate",
+				"oracle",
+				"poison",
+				"void"
+			],
+			"subclass": {
+				"Mystery|Oracle|APG": [
+					"Blight|LODM"
+				]
+			},
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"targets": "1 living creature",
+			"savingThrow": {
+				"type": [
+					"F"
+				]
+			},
+			"entries": [
+				"Weeping sores open on the target as you expose it to decay, dealing {@damage 1d4} {@trait void|PC1} damage and {@damage 1d4} {@trait poison} damage plus 1 {@condition Persistent Damage|PC1|persistent bleed damage}. The target must attempt a Fortitude save.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The target is unaffected."
+						],
+						"Success": [
+							"The target takes half the initial damage and no persistent bleed damage."
+						],
+						"Failure": [
+							"The target takes full damage."
+						],
+						"Critical Failure": [
+							"The creature takes double initial damage and double persistent bleed damage."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"2": [
+						"The void damage and poison damage each increase by {@damage 1d4}, and the persistent bleed damage increases by 2."
+					]
+				}
+			}
+		},
+		{
+			"name": "Wall of Radiance",
+			"source": "LODM",
+			"remaster": true,
+			"page": 261,
+			"level": 3,
+			"traits": [
+				"concentrate",
+				"fire",
+				"light",
+				"manipulate"
+			],
+			"traditions": [
+				"arcane",
+				"primal"
+			],
+			"cast": {
+				"number": 3,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"savingThrow": {
+				"type": [
+					"F"
+				]
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You create a thin wall of brilliant light in a straight line up to 60 feet long and 10 feet high. You must create the wall in an unbroken open space so its edges don't pass through any creatures or objects, or the spell is lost. The wall stands vertically and, if you wish, can be of a shorter length or height. Creatures adjacent to the wall are {@condition dazzled|PC1}. Creatures that move through the wall take {@damage 2d6} fire damage (basic Fortitude save) as the concentrated light burns them."
+			],
+			"heightened": {
+				"X": {
+					"4": [
+						"The {@trait light} makes it difficult to discern creatures on the other side. Creatures are {@condition concealed|PC1} to other creatures on the opposite side of the wall from them. The fire damage increases to {@damage 3d6}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Wall of Shadow",
+			"source": "LODM",
+			"remaster": true,
+			"page": 261,
+			"level": 3,
+			"traits": [
+				"concentrate",
+				"darkness",
+				"manipulate"
+			],
+			"traditions": [
+				"arcane",
+				"occult"
+			],
+			"cast": {
+				"number": 3,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 30
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You form a wall of pure darkness in a straight line up to 60 feet long and 10 feet high. You must create the wall in an unbroken open space so its edges don't pass through any creatures or objects, or the spell is lost. The wall stands vertically and, if you wish, can be of a shorter length or height. The wall prevents light from passing through and appears as a sheet of pure darkness to creatures observing it. Creatures without darkvision or those unable to see through darkness can't see creatures on the other side of the wall. The wall is too thin for creatures to Hide in the darkness itself, but creatures can {@action Hide|PC1} from creatures on the other side of the wall as normal."
+			],
+			"heightened": {
+				"X": {
+					"5": [
+						"Creatures with darkvision (but not greater darkvision) can barely see through the wall. They treat targets seen through the wall as {@condition concealed|PC1}."
+					],
+					"7": [
+						"Creatures with greater darkvision can barely see through the darkness. They treat targets seen through the wall as concealed. All other creatures are unable to see through the darkness at all."
+					]
+				}
+			}
+		},
+		{
+			"name": "Whirling Scarves",
+			"source": "LODM",
+			"remaster": true,
+			"page": 261,
+			"level": 3,
+			"traits": [
+				"concentrate",
+				"force",
+				"manipulate"
+			],
+			"traditions": [
+				"divine",
+				"occult"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"You surround yourself in a vortex of whirling colorful scarves of force that obfuscate you and disorient your foes. You gain the benefits of the {@condition concealed|PC1} condition, but only against ranged and melee attacks. When a melee attack fails to hit you because of the flat check for the concealed condition, the scarves snag the weapon or unarmed attack, and the creature takes a \u20131 circumstance penalty to further attacks with that weapon or unarmed attack until the end of its turn (or the end of its next turn, if it wasn't the creature's turn). The timing of the scarves' movement is harder to predict for ranged attackers, so the flat check for the concealed condition against ranged attacks increases from DC 5 to DC 6. You can Dismiss this spell."
+			],
+			"heightened": {
+				"plusX": {
+					"2": [
+						"The circumstance penalty to further attacks with a melee weapon or unarmed attack the scarves snag increases by 1. The DC of the flat check for the concealed condition against ranged attacks increases by 1."
+					]
+				}
+			}
+		},
+		{
+			"name": "Winter Bolt",
+			"source": "LODM",
+			"remaster": true,
+			"page": 263,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"attack",
+				"cleric",
+				"cold",
+				"concentrate",
+				"focus",
+				"manipulate"
+			],
+			"domains": [
+				"cold|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 60
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"AC"
+				]
+			},
+			"entries": [
+				"You fling a hollow icicle filled with winter's wrath. Make a spell attack against the target's AC. The bolt deals {@damage 1d8} piercing damage and lodges in the target. At the end of the target's next turn, the bolt shatters, releasing a whirl of snow and ice that deals {@damage 1d12} {@trait cold} damage to the target and all adjacent creatures. The bolt can be removed with an Interact action, which causes it to melt harmlessly without detonating.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The initial bolt deals full damage and is especially well anchored, taking 2 {@action Interact|PC1} actions to remove. The bolt's explosion deals double damage."
+						],
+						"Success": [
+							"The bolt and its explosion deal full damage."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The bolt's initial damage increases by {@damage 1d8} and the explosion damage increases by {@damage 1d12}."
+					]
+				}
+			}
+		},
+		{
+			"name": "Withering Grasp",
+			"source": "LODM",
+			"remaster": true,
+			"page": 263,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"attack",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate",
+				"void"
+			],
+			"domains": [
+				"decay|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "touch"
+			},
+			"targets": "1 creature or object",
+			"savingThrow": {
+				"type": [
+					"AC"
+				]
+			},
+			"entries": [
+				"Your touch rots organic material and decays objects. Make a spell attack against the target's AC. Your touch deals {@damage 1d12} {@trait void|PC1} damage plus {@damage 1d4} {@condition Persistent Damage|PC1|persistent void damage}. If a creature uses an item to block withering grasp, such as with the {@feat Shield Block|PC1} reaction, the item is automatically affected, but the creature doesn't take damage (even if there is damage left over after the shield's Hardness). Unlike normal void damage, the void damage from {@i withering grasp} damages objects, {@trait Construct||constructs}, and the like by eroding away their substance.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"Your touch deals double damage (both initial and persistent). If you target an object, lower its Hardness by 4 for 1 minute."
+						],
+						"Success": [
+							"Your touch deals full damage. If you target an object, lower its Hardness by 2 for 1 minute."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The damage increases by {@damage 1d12} and the persistent damage increases by 1. If you target an object, lower its Hardness by an additional 1 point on both a success and a critical success."
+					]
+				}
+			}
+		},
+		{
+			"name": "Wood Walk",
+			"source": "LODM",
+			"remaster": true,
+			"page": 271,
+			"focus": true,
+			"level": 4,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"manipulate",
+				"wood"
+			],
+			"domains": [
+				"wood|RoE"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"duration": {
+				"number": 1,
+				"unit": "minute"
+			},
+			"entries": [
+				"Wood shapes itself according to your will readily, making staircases appear as you climb up the side of a tree, automatically weaving vines into ladders, or lowering branches to lift you up to the top. When you {@action Cast a Spell||Cast this Spell}, move up to your Speed in any direction or along any surface, so long as there are living plants or trees of size Large or larger within 15 feet of you. The wood allows you to move but doesn't protect you from hazardous terrain or other dangers. Each time you {@action Sustain|PC1} this spell, you can move again in the same way."
+			],
+			"heightened": {
+				"X": {
+					"8": [
+						"The duration of this spell becomes 10 minutes. You no longer need to Sustain the spell to extend its duration, but you can Sustain it to move as described."
+					]
+				}
+			}
+		},
+		{
+			"name": "Zenith Star",
+			"source": "LODM",
+			"remaster": true,
+			"page": 269,
+			"focus": true,
+			"level": 1,
+			"traits": [
+				"uncommon",
+				"cleric",
+				"concentrate",
+				"focus",
+				"light",
+				"manipulate"
+			],
+			"domains": [
+				"star|LOGM"
+			],
+			"cast": {
+				"number": 2,
+				"unit": "action"
+			},
+			"range": {
+				"unit": "feet",
+				"number": 60
+			},
+			"targets": "1 creature",
+			"savingThrow": {
+				"type": [
+					"F"
+				]
+			},
+			"duration": {
+				"number": 1,
+				"unit": "day"
+			},
+			"entries": [
+				"You call a tiny star to orbit a creature in a sparkling halo before shooting up into the heavens, where it marks the creature's rough location. The target must attempt a Fortitude save.",
+				{
+					"type": "successDegree",
+					"entries": {
+						"Critical Success": [
+							"The target is unaffected."
+						],
+						"Success": [
+							"The target is {@condition dazzled|PC1} for 1 round."
+						],
+						"Failure": [
+							"The target is dazzled for 1 round. While the spell persists, as long as you can see the night sky and the target is visible from the same night sky, you can sense the approximate direction and distance to the creature by {@action Sustain|PC1|Sustaining} the spell. This is enough to track the creature, but not pinpoint their exact square (for instance, to make an attack). You can set a number of zenith stars equal to your Wisdom modifier; if you exceed this number, your oldest zenith star is automatically {@action Dismiss|PC1|Dismissed}."
+						],
+						"Critical Failure": [
+							"As failure, but the target is {@condition blinded|PC1} for 1 round."
+						]
+					}
+				}
+			],
+			"heightened": {
+				"plusX": {
+					"1": [
+						"The duration increases by 1 day."
+					]
+				},
+				"X": {
+					"4": [
+						"You ignore the {@condition concealed|PC1} condition against targets marked by zenith star."
+					]
+				}
+			}
+		}
+	]
+}
