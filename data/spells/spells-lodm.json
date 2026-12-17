@@ -170,7 +170,7 @@
 				"morph"
 			],
 			"domains": [
-				"change|LOGM"
+				"change|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -207,7 +207,7 @@
 				"focus"
 			],
 			"domains": [
-				"change|LOGM"
+				"change|LODM"
 			],
 			"cast": {
 				"number": 1,
@@ -315,6 +315,7 @@
 				]
 			},
 			"duration": {
+				"dismiss": true,
 				"number": 1,
 				"unit": "hour"
 			},
@@ -402,7 +403,7 @@
 				"wood"
 			],
 			"domains": [
-				"wood|RoE"
+				"wood|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -535,7 +536,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"star|LOGM"
+				"star|LODM"
 			],
 			"cast": {
 				"number": 3,
@@ -558,6 +559,7 @@
 				"basic": true
 			},
 			"duration": {
+				"dismiss": true,
 				"number": 1,
 				"unit": "minute"
 			},
@@ -675,7 +677,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"lightning|LOGM"
+				"lightning|LODM"
 			],
 			"cast": {
 				"number": 1,
@@ -782,7 +784,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"lightning|LOGM"
+				"lightning|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -835,7 +837,7 @@
 				"mental"
 			],
 			"domains": [
-				"naga|AoE5"
+				"naga|LODM"
 			],
 			"cast": {
 				"number": 1,
@@ -858,10 +860,16 @@
 					"type": "successDegree",
 					"entries": {
 						"Critical Success": [
-							"The creature is unaffected.",
-							"{@b Success} The creature takes half damage.",
-							"{@b Failure} The creature takes full damage and is {@condition stupefied|PC1|stupefied 1} for {@damage 1d4} rounds.",
-							"{@b Critical Failure} As failure, but the creature takes double damage and is {@condition stupefied|PC1|stupefied 2} for {@damage 1d4} rounds."
+							"The creature is unaffected."
+						],
+						"Success": [
+							"The creature takes half damage."
+						],
+						"Failure": [
+							"The creature takes full damage and is {@condition stupefied|PC1|stupefied 1} for {@dice 1d4} rounds."
+						],
+						"Critical Failure": [
+							"As failure, but the creature takes double damage and is {@condition stupefied|PC1|stupefied 2} for {@dice 1d4} rounds."
 						]
 					}
 				},
@@ -994,7 +1002,7 @@
 				"mental"
 			],
 			"domains": [
-				"introspection|BL6"
+				"introspection|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -1017,7 +1025,7 @@
 				"unit": "minute"
 			},
 			"entries": [
-				"You show the target the spiraling web of actions and consequences that is their life and the changes wrought by these decisions upon themselves and those around them. These events swirl around the target like shards of {@condition broken|PC1} pottery. When you {@action Cast a Spell||Cast} or {@action Sustain|PC1} this Spell, you force the target to confront an alternate permutation of themselves, witnessing the events of their life as if they'd chosen another path. They take {@damage 4d6} {@trait mental} damage (basic Will save) and are {@condition clumsy|PC1|clumsy 1} until the beginning of your next turn. On a critical success, the spell ends."
+				"You show the target the spiraling web of actions and consequences that is their life and the changes wrought by these decisions upon themselves and those around them. These events swirl around the target like shards of broken pottery. When you {@action Cast a Spell||Cast} or {@action Sustain|PC1} this Spell, you force the target to confront an alternate permutation of themselves, witnessing the events of their life as if they'd chosen another path. They take {@damage 4d6} {@trait mental} damage (basic Will save) and are {@condition clumsy|PC1|clumsy 1} until the beginning of your next turn. On a critical success, the spell ends."
 			],
 			"heightened": {
 				"plusX": {
@@ -1058,6 +1066,7 @@
 				]
 			},
 			"duration": {
+				"dismiss": true,
 				"number": 1,
 				"unit": "day"
 			},
@@ -1103,7 +1112,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"time|LOGM"
+				"time|LODM"
 			],
 			"cast": {
 				"number": 1,
@@ -1116,6 +1125,7 @@
 			},
 			"targets": "the triggering creature or object",
 			"duration": {
+				"dismiss": true,
 				"number": 1,
 				"unit": "round"
 			},
@@ -1140,7 +1150,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"cold|LOGM"
+				"cold|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -1159,6 +1169,7 @@
 				"basic": true
 			},
 			"duration": {
+				"dismiss": true,
 				"number": 1,
 				"unit": "minute"
 			},
@@ -1189,7 +1200,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"plague|LOGM"
+				"plague|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -1211,13 +1222,41 @@
 					"type": "successDegree",
 					"entries": {
 						"Success": [
-							"The target is unaffected.",
-							"{@b Failure} The target is afflicted with stage 1 divine plague.",
-							"{@b Critical Failure} The target is afflicted with stage 2 divine plague."
+							"The target is unaffected."
+						],
+						"Failure": [
+							"The target is afflicted with stage 1 divine plague."
+						],
+						"Critical Failure": [
+							"The target is afflicted with stage 2 divine plague."
 						]
 					}
 				},
-				"{@b Divine Plague} (disease) {@b Level 1}; Stage 1 {@condition clumsy|PC1|clumsy 1}, {@condition enfeebled|PC1|enfeebled 1}, or {@condition stupefied|PC1|stupefied 1} (1 round); {@b Stage 2} {@condition slowed|PC1|slowed 1} and {@condition clumsy|PC1|clumsy 1}, {@condition enfeebled|PC1|enfeebled 1}, or {@condition stupefied|PC1|stupefied 1} (1 round); {@b Stage 3} {@condition clumsy|PC1|clumsy 1}, {@condition enfeebled|PC1|enfeebled 1}, or {@condition stupefied|PC1|stupefied 1} and the target can't recover from the condition until they are cured (1 day)"
+				{
+					"type": "affliction",
+					"name": "Divine Plague",
+					"traits": [
+						"disease"
+					],
+					"level": 1,
+					"stages": [
+						{
+							"stage": 1,
+							"entry": "{@condition clumsy|PC1|clumsy 1}, {@condition enfeebled|PC1|enfeebled 1}, or {@condition stupefied|PC1|stupefied 1}",
+							"duration": "1 round"
+						},
+						{
+							"stage": 2,
+							"entry": "{@condition slowed|PC1|slowed 1} and {@condition clumsy|PC1|clumsy 1}, {@condition enfeebled|PC1|enfeebled 1}, or {@condition stupefied|PC1|stupefied 1}",
+							"duration": "1 round"
+						},
+						{
+							"stage": 3,
+							"entry": "{@condition clumsy|PC1|clumsy 1}, {@condition enfeebled|PC1|enfeebled 1}, or {@condition stupefied|PC1|stupefied 1} and the target can't recover from the condition until they are cured",
+							"duration": "1 day"
+						}
+					]
+				}
 			],
 			"heightened": {
 				"X": {
@@ -1264,6 +1303,7 @@
 				]
 			},
 			"duration": {
+				"dismiss": true,
 				"number": 1,
 				"unit": "minute"
 			},
@@ -1345,7 +1385,7 @@
 				"nonlethal"
 			],
 			"domains": [
-				"dust|LOGM"
+				"dust|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -1391,7 +1431,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"duty|LOGM"
+				"duty|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -1408,6 +1448,7 @@
 				]
 			},
 			"duration": {
+				"dismiss": true,
 				"number": 1,
 				"unit": "minute"
 			},
@@ -1437,7 +1478,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"soul|LOGM"
+				"soul|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -1478,7 +1519,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"soul|LOGM"
+				"soul|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -1505,7 +1546,7 @@
 							"The target is {@condition stunned|PC1|stunned 1} as its soul briefly loses its connection to their body."
 						],
 						"Critical Failure": [
-							"The target's soul exits its body and the target's body becomes {@condition stunned|PC1} for 1 round. While their body is {@condition stunned|PC1} in this way, the target remains fully aware in soul form; they simply can't consciously move their body (though the body makes basic instinctual defensive movements). The target's soul has the {@trait incorporeal|B1} trait, is {@condition invisible|PC1}, and has a fly Speed of 60 feet. It can't {@trait attack}, {@action Cast a Spell||cast spells}, or attempt any skill checks that require a physical body, and it must always maintain line of effect to the target's body. When the target's body ceases being {@condition stunned|PC1}, the target's soul instantly returns to their body as the target wakes."
+							"The target's soul exits its body and the target's body becomes {@condition stunned|PC1} for 1 round. While their body is {@condition stunned|PC1} in this way, the target remains fully aware in soul form; they simply can't consciously move their body (though the body makes basic instinctual defensive movements). The target's soul has the {@trait incorporeal|B1} trait, is {@condition invisible|PC1}, and has a fly Speed of 60 feet. It can't attack, {@action Cast a Spell||cast spells}, or attempt any skill checks that require a physical body, and it must always maintain line of effect to the target's body. When the target's body ceases being {@condition stunned|PC1}, the target's soul instantly returns to their body as the target wakes."
 						]
 					}
 				}
@@ -1800,7 +1841,7 @@
 				"void"
 			],
 			"domains": [
-				"decay|LOGM"
+				"decay|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -1925,7 +1966,7 @@
 				"mental"
 			],
 			"domains": [
-				"abomination|AV3"
+				"abomination|LODM"
 			],
 			"cast": {
 				"number": 1,
@@ -2005,6 +2046,7 @@
 				]
 			},
 			"duration": {
+				"dismiss": true,
 				"number": 7,
 				"unit": "day",
 				"entry": "1 week"
@@ -2054,7 +2096,7 @@
 				"mental"
 			],
 			"domains": [
-				"repose|LOGM"
+				"repose|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -2101,7 +2143,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"plague|LOGM"
+				"plague|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -2194,7 +2236,7 @@
 				"visual"
 			],
 			"domains": [
-				"glyph|LOGM"
+				"glyph|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -2206,6 +2248,7 @@
 			},
 			"targets": "1 creature",
 			"duration": {
+				"dismiss": true,
 				"number": 1,
 				"unit": "minute"
 			},
@@ -2259,7 +2302,7 @@
 				"mental"
 			],
 			"domains": [
-				"introspection|BL6"
+				"introspection|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -2365,7 +2408,7 @@
 				"mental"
 			],
 			"domains": [
-				"sorrow|LOGM"
+				"sorrow|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -2438,7 +2481,7 @@
 				"visual"
 			],
 			"domains": [
-				"abomination|AV3"
+				"abomination|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -2618,6 +2661,7 @@
 			},
 			"targets": "1 flat unattended surface or a non-magical object of light Bulk",
 			"duration": {
+				"dismiss": true,
 				"number": 1,
 				"unit": "day"
 			},
@@ -2767,7 +2811,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"vigil|LOGM"
+				"vigil|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -2808,7 +2852,7 @@
 				"mental"
 			],
 			"domains": [
-				"sorrow|LOGM"
+				"sorrow|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -2939,7 +2983,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"dust|LOGM"
+				"dust|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -3098,7 +3142,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"toil|RoE"
+				"toil|LODM"
 			],
 			"cast": {
 				"number": 1,
@@ -3220,7 +3264,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"glyph|LOGM"
+				"glyph|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -3299,7 +3343,7 @@
 				"mental"
 			],
 			"domains": [
-				"vigil|LOGM"
+				"vigil|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -3344,7 +3388,7 @@
 				"metal"
 			],
 			"domains": [
-				"metal|RoE"
+				"metal|LODM"
 			],
 			"cast": {
 				"number": 1,
@@ -3435,7 +3479,7 @@
 				"metal"
 			],
 			"domains": [
-				"metal|RoE"
+				"metal|LODM"
 			],
 			"cast": {
 				"number": 1,
@@ -3471,7 +3515,7 @@
 				"mental"
 			],
 			"domains": [
-				"repose|LOGM"
+				"repose|LODM"
 			],
 			"cast": {
 				"number": 1,
@@ -3754,7 +3798,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"naga|AoE5"
+				"naga|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -3878,6 +3922,7 @@
 			},
 			"targets": "1 unattended object up to 1 Bulk",
 			"duration": {
+				"dismiss": true,
 				"number": 1,
 				"unit": "minute"
 			},
@@ -3908,7 +3953,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"time|LOGM"
+				"time|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -3965,13 +4010,14 @@
 				"polymorph"
 			],
 			"domains": [
-				"swarm|LOGM"
+				"swarm|LODM"
 			],
 			"cast": {
 				"number": 2,
 				"unit": "action"
 			},
 			"duration": {
+				"dismiss": true,
 				"number": 5,
 				"unit": "minute"
 			},
@@ -4001,7 +4047,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"swarm|LOGM"
+				"swarm|LODM"
 			],
 			"cast": {
 				"number": 3,
@@ -4042,7 +4088,7 @@
 				"focus"
 			],
 			"domains": [
-				"duty|LOGM"
+				"duty|LODM"
 			],
 			"cast": {
 				"unit": "varies",
@@ -4175,6 +4221,7 @@
 				]
 			},
 			"duration": {
+				"dismiss": true,
 				"number": 1,
 				"unit": "minute"
 			},
@@ -4290,7 +4337,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"toil|RoE"
+				"toil|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -4461,7 +4508,7 @@
 			"heightened": {
 				"X": {
 					"4": [
-						"The {@trait light} makes it difficult to discern creatures on the other side. Creatures are {@condition concealed|PC1} to other creatures on the opposite side of the wall from them. The fire damage increases to {@damage 3d6}."
+						"The light makes it difficult to discern creatures on the other side. Creatures are {@condition concealed|PC1} to other creatures on the opposite side of the wall from them. The fire damage increases to {@damage 3d6}."
 					]
 				}
 			}
@@ -4527,6 +4574,7 @@
 				"unit": "action"
 			},
 			"duration": {
+				"dismiss": true,
 				"number": 1,
 				"unit": "minute"
 			},
@@ -4558,7 +4606,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"cold|LOGM"
+				"cold|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -4613,7 +4661,7 @@
 				"void"
 			],
 			"domains": [
-				"decay|LOGM"
+				"decay|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -4666,7 +4714,7 @@
 				"wood"
 			],
 			"domains": [
-				"wood|RoE"
+				"wood|LODM"
 			],
 			"cast": {
 				"number": 2,
@@ -4704,7 +4752,7 @@
 				"manipulate"
 			],
 			"domains": [
-				"star|LOGM"
+				"star|LODM"
 			],
 			"cast": {
 				"number": 2,
